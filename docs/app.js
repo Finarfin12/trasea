@@ -509,16 +509,16 @@
   }
 
   var AKSERA_RELEASE_API = "https://api.github.com/repos/Finarfin12/aksera/releases?per_page=20";
-  var AKSERA_CACHE_KEY = "aksera-release-v1";
+  var AKSERA_CACHE_KEY = "aksera-release-v2";
   var AKSERA_FALLBACK = {
-    tag: "v0.6.3",
+    tag: "v0.6.4",
     htmlUrl: "https://github.com/Finarfin12/aksera/releases/latest",
     asset: {
-      name: "Aksera_0.6.3_x64-portable.zip",
-      url: "https://github.com/Finarfin12/aksera/releases/download/v0.6.3/Aksera_0.6.3_x64-portable.zip",
-      size: 21076377
+      name: "Aksera_0.6.4_x64-portable.zip",
+      url: "https://github.com/Finarfin12/aksera/releases/download/v0.6.4/Aksera_0.6.4_x64-portable.zip",
+      size: 21147143
     },
-    sumsUrl: "https://github.com/Finarfin12/aksera/releases/download/v0.6.3/SHA256SUMS.txt",
+    sumsUrl: "https://github.com/Finarfin12/aksera/releases/download/v0.6.4/SHA256SUMS.txt",
     downloadCount: 0
   };
   var akseraState = {
@@ -633,10 +633,10 @@
           }
         })
         .catch(function () {
-          // Keep static v0.6.3 fallback without affecting Trasea.
+          // Keep static v0.6.4 fallback without affecting Trasea.
         });
     } catch (_) {
-      // Keep static v0.6.3 fallback.
+      // Keep static v0.6.4 fallback.
     }
   }
 
@@ -884,16 +884,16 @@
   }
 
   var AKSERA_RELEASE_API = "https://api.github.com/repos/Finarfin12/aksera/releases?per_page=20";
-  var AKSERA_CACHE_KEY = "aksera-release-v1";
+  var AKSERA_CACHE_KEY = "aksera-release-v2";
   var AKSERA_FALLBACK = {
-    tag: "v0.6.3",
+    tag: "v0.6.4",
     htmlUrl: "https://github.com/Finarfin12/aksera/releases/latest",
     asset: {
-      name: "Aksera_0.6.3_x64-portable.zip",
-      url: "https://github.com/Finarfin12/aksera/releases/download/v0.6.3/Aksera_0.6.3_x64-portable.zip",
-      size: 21076377
+      name: "Aksera_0.6.4_x64-portable.zip",
+      url: "https://github.com/Finarfin12/aksera/releases/download/v0.6.4/Aksera_0.6.4_x64-portable.zip",
+      size: 21147143
     },
-    sumsUrl: "https://github.com/Finarfin12/aksera/releases/download/v0.6.3/SHA256SUMS.txt",
+    sumsUrl: "https://github.com/Finarfin12/aksera/releases/download/v0.6.4/SHA256SUMS.txt",
     downloadCount: 0
   };
   var akseraState = {
@@ -1008,10 +1008,10 @@
           }
         })
         .catch(function () {
-          // Keep static v0.6.3 fallback without affecting Trasea.
+          // Keep static v0.6.4 fallback without affecting Trasea.
         });
     } catch (_) {
-      // Keep static v0.6.3 fallback.
+      // Keep static v0.6.4 fallback.
     }
   }
 
