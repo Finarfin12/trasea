@@ -43,6 +43,7 @@
       "a11y.featureTabs": "Trasea features",
       "nav.features": "Features",
       "nav.formats": "Formats",
+      "nav.aksera": "Aksera",
       "nav.download": "Download",
       "nav.faq": "FAQ",
       "nav.getTrasea": "Download",
@@ -184,6 +185,42 @@
       "faq.a4": "Trasea provides native 64-bit builds for Windows 10/11 (NSIS Installer and Portable ZIP) as well as macOS (both Apple Silicon ARM64 and Intel x64 DMG packages).",
       "faq.q5": "How do I report a bug or request a feature?",
       "faq.a5": "Open an issue directly on GitHub at Finarfin12/trasea/issues with your OS version, steps to reproduce, or a sample file description.",
+      "faq.q6": "Is Aksera part of Trasea?",
+      "faq.a6": "No. Aksera is a separate offline font editor created by the same author.",
+      "faq.q7": "Does Aksera run on macOS?",
+      "faq.a7": "Not yet. Aksera currently supports Windows 10 and Windows 11 64-bit.",
+      "aksera.eyebrow": "COMPANION FONT STUDIO",
+      "aksera.mitBadge": "MIT open source",
+      "aksera.title": "Offline Windows font editor, built with Rust.",
+      "aksera.subtitle": "Create, clean up, and export TTF and WOFF2 fonts directly on your Windows computer — with zero cloud uploads and zero subscriptions.",
+      "aksera.f1Title": "Draw and clean up outlines",
+      "aksera.f1Desc": "Draw cubic Bézier curves, run live checks C1–C9, and repair outline issues in a single click.",
+      "aksera.f2Title": "Spacing and kerning preview",
+      "aksera.f2Desc": "Adjust sidebearings and kerning pairs side by side while checking live preview text.",
+      "aksera.f3Title": "Import SVG and open TTF/OTF",
+      "aksera.f3Desc": "Drop SVG artwork into any glyph or open existing TTF, OTF, TTC, and OTC fonts as UFO projects.",
+      "aksera.f4Title": "Letter photos and handwriting sheets",
+      "aksera.f4Desc": "Print A4 or Letter sheets, write by hand, and trace single letters or full sheets offline.",
+      "aksera.f5Title": "Export TTF/WOFF2 and test live",
+      "aksera.f5Desc": "Build TTF and WOFF2 fonts, verify pre-export checks, and test temporarily in Windows or a browser.",
+      "aksera.f6Title": "Bring-your-own AI or MCP",
+      "aksera.f6Desc": "Stays completely off until turned on. Connect your own API key, local CLI, or Claude Desktop via MCP.",
+      "aksera.altCheck": "Aksera Check panel explaining outline rule findings in dark mode",
+      "aksera.capCheck": "Outline checks C1–C9 with one-click fixes and explanations",
+      "aksera.altSvg": "Aksera Import SVG dialog showing preview and metric lines",
+      "aksera.capSvg": "Import SVG directly into the active glyph with metric fitting",
+      "aksera.altFont": "Aksera Open font dialog displaying font summary and embedding permissions",
+      "aksera.capFont": "Open TTF, OTF, TTC, and OTC fonts with embedding permission checks",
+      "aksera.altSheet": "Aksera Import handwriting sheet dialog showing detected glyph grid",
+      "aksera.capSheet": "Import handwriting sheets and inspect every detected letter cell",
+      "aksera.downloadCta": "Download Aksera for Windows",
+      "aksera.downloadsCount": "{count} downloads",
+      "aksera.shaLink": "SHA-256 checksums",
+      "aksera.allReleases": "All Aksera releases",
+      "aksera.repoLink": "Aksera on GitHub",
+      "aksera.smartScreen": "Windows 10 and 11 64-bit portable ZIP. Executables are not code-signed yet; if Windows SmartScreen appears, choose More info → Run anyway. MIT open source.",
+      "aksera.proofStrip": "100% offline · English & Indonesian · 134 automated Rust tests · MIT",
+      "footer.aksera": "Aksera GitHub",
       "footer.tagline": "Clean curves. Ready to cut. Local-first open-source vectorization studio.",
       "footer.releases": "Releases",
       "footer.changelog": "Changelog",
@@ -197,6 +234,7 @@
       "a11y.featureTabs": "Fitur Trasea",
       "nav.features": "Fitur",
       "nav.formats": "Format",
+      "nav.aksera": "Aksera",
       "nav.download": "Unduh",
       "nav.faq": "FAQ",
       "nav.getTrasea": "Unduh",
@@ -338,6 +376,42 @@
       "faq.a4": "Trasea menyediakan build 64-bit asli untuk Windows 10/11 (Installer NSIS dan ZIP Portabel) serta macOS (paket DMG Apple Silicon ARM64 maupun Intel x64).",
       "faq.q5": "Bagaimana cara melapor bug atau mengusulkan fitur baru?",
       "faq.a5": "Buka issue langsung di GitHub Finarfin12/trasea/issues dengan menyertakan versi OS, langkah reproduksi, atau contoh kasus.",
+      "faq.q6": "Apakah Aksera bagian dari Trasea?",
+      "faq.a6": "Tidak. Aksera adalah aplikasi editor font offline terpisah dari pembuat yang sama.",
+      "faq.q7": "Apakah Aksera bisa berjalan di macOS?",
+      "faq.a7": "Belum. Saat ini Aksera baru tersedia untuk Windows 10 dan Windows 11 64-bit.",
+      "aksera.eyebrow": "STUDIO FONT PENDAMPING",
+      "aksera.mitBadge": "Open source MIT",
+      "aksera.title": "Editor font Windows offline, dibangun dengan Rust.",
+      "aksera.subtitle": "Buat, rapikan, dan ekspor font TTF serta WOFF2 langsung di komputer Windows — tanpa unggah ke cloud dan tanpa langganan.",
+      "aksera.f1Title": "Gambar dan rapikan kontur",
+      "aksera.f1Desc": "Gambar kurva Bézier kubik, jalankan Periksa C1–C9 secara langsung, dan perbaiki masalah kontur dalam satu klik.",
+      "aksera.f2Title": "Spasi dan kerning dengan pratinjau",
+      "aksera.f2Desc": "Atur jarak sisi dan pasangan kerning berdampingan sambil melihat pratinjau teks secara langsung.",
+      "aksera.f3Title": "Impor SVG dan buka TTF/OTF",
+      "aksera.f3Desc": "Masukkan bentuk vektor SVG ke glyph aktif atau buka font TTF, OTF, TTC, dan OTC menjadi proyek UFO.",
+      "aksera.f4Title": "Foto huruf dan lembar tulisan tangan",
+      "aksera.f4Desc": "Cetak lembar A4 atau Letter, tulis dengan tangan, lalu jiplak satu huruf atau satu lembar penuh secara offline.",
+      "aksera.f5Title": "Ekspor TTF/WOFF2 dan uji langsung",
+      "aksera.f5Desc": "Bangun font TTF dan WOFF2, loloskan cek pra-ekspor, lalu uji sementara di Windows atau di browser.",
+      "aksera.f6Title": "AI dengan kunci API sendiri atau MCP",
+      "aksera.f6Desc": "Sepenuhnya mati sampai dinyalakan. Hubungkan kunci API sendiri, CLI lokal, atau Claude Desktop lewat MCP.",
+      "aksera.altCheck": "Panel Periksa Aksera yang menjelaskan temuan aturan kontur dalam tema gelap",
+      "aksera.capCheck": "Pemeriksaan kontur C1–C9 lengkap dengan perbaikan satu klik dan penjelasan",
+      "aksera.altSvg": "Dialog Impor SVG Aksera menampilkan pratinjau dan garis metrik",
+      "aksera.capSvg": "Impor SVG langsung ke glyph aktif dengan penyesuaian metrik",
+      "aksera.altFont": "Dialog Buka font Aksera menampilkan ringkasan font dan izin semat",
+      "aksera.capFont": "Buka font TTF, OTF, TTC, dan OTC beserta pemeriksaan izin semat",
+      "aksera.altSheet": "Dialog Impor lembar tulisan tangan Aksera menampilkan kisi glyph terdeteksi",
+      "aksera.capSheet": "Impor lembar tulisan tangan dan periksa setiap kotak huruf yang terdeteksi",
+      "aksera.downloadCta": "Unduh Aksera untuk Windows",
+      "aksera.downloadsCount": "{count} unduhan",
+      "aksera.shaLink": "Checksum SHA-256",
+      "aksera.allReleases": "Semua rilis Aksera",
+      "aksera.repoLink": "Aksera di GitHub",
+      "aksera.smartScreen": "ZIP portabel Windows 10 dan 11 64-bit. Berkas program belum bertanda tangan digital; jika Windows SmartScreen muncul, pilih More info → Run anyway. Open source MIT.",
+      "aksera.proofStrip": "100% offline · Bahasa Indonesia & Inggris · 134 uji otomatis Rust · MIT",
+      "footer.aksera": "GitHub Aksera",
       "footer.tagline": "Kurva bersih. Siap potong. Studio vektorisasi lokal dan open source.",
       "footer.releases": "Rilis",
       "footer.changelog": "Catatan Perubahan",
@@ -429,6 +503,139 @@
     state.downloadCount = data.downloadCount;
     applyReleaseUI();
     applyRepoMetaUI();
+    applyAkseraReleaseUI();
+  }
+
+  var AKSERA_RELEASE_API = "https://api.github.com/repos/Finarfin12/aksera/releases?per_page=20";
+  var AKSERA_CACHE_KEY = "aksera-release-v1";
+  var AKSERA_FALLBACK = {
+    tag: "v0.6.3",
+    htmlUrl: "https://github.com/Finarfin12/aksera/releases/latest",
+    asset: {
+      name: "Aksera_0.6.3_x64-portable.zip",
+      url: "https://github.com/Finarfin12/aksera/releases/download/v0.6.3/Aksera_0.6.3_x64-portable.zip",
+      size: 21076377
+    },
+    sumsUrl: "https://github.com/Finarfin12/aksera/releases/download/v0.6.3/SHA256SUMS.txt",
+    downloadCount: 0
+  };
+  var akseraState = {
+    release: AKSERA_FALLBACK
+  };
+
+  function parseAkseraReleases(payload) {
+    if (!Array.isArray(payload)) return null;
+    var publicReleases = payload.filter(function (rel) { return rel && !rel.draft; });
+    var stable = publicReleases.find(function (rel) { return !rel.prerelease; });
+    if (!stable || !stable.tag_name || !Array.isArray(stable.assets)) return null;
+
+    var setupAsset = null;
+    var zipAsset = null;
+    var sumsAsset = null;
+    stable.assets.forEach(function (asset) {
+      var name = String((asset && asset.name) || "");
+      var item = {
+        name: name,
+        url: asset.browser_download_url,
+        size: asset.size || 0
+      };
+      if (/-setup\.exe$/i.test(name) && !setupAsset) setupAsset = item;
+      else if (/_x64-portable\.zip$/i.test(name) && !zipAsset) zipAsset = item;
+      else if (/^SHA256SUMS\.txt$/i.test(name) && !sumsAsset) sumsAsset = item;
+    });
+
+    var primaryAsset = setupAsset || zipAsset;
+    if (!primaryAsset || !primaryAsset.url) return null;
+
+    var totalDownloads = 0;
+    publicReleases.forEach(function (rel) {
+      if (!Array.isArray(rel.assets)) return;
+      rel.assets.forEach(function (asset) {
+        if (/\.(exe|zip)$/i.test(String(asset.name || "")) && Number.isSafeInteger(asset.download_count) && asset.download_count >= 0) {
+          totalDownloads += asset.download_count;
+        }
+      });
+    });
+
+    return {
+      tag: stable.tag_name,
+      htmlUrl: stable.html_url || AKSERA_FALLBACK.htmlUrl,
+      asset: primaryAsset,
+      sumsUrl: sumsAsset && sumsAsset.url ? sumsAsset.url : AKSERA_FALLBACK.sumsUrl,
+      downloadCount: totalDownloads
+    };
+  }
+
+  function applyAkseraReleaseUI() {
+    var rel = akseraState.release || AKSERA_FALLBACK;
+    var verEl = document.getElementById("aksera-version");
+    var btnEl = document.getElementById("aksera-download-btn");
+    var metaEl = document.getElementById("aksera-asset-meta");
+    var shaEl = document.getElementById("aksera-sha-link");
+    var allEl = document.getElementById("aksera-releases-link");
+    var cntEl = document.getElementById("aksera-download-count");
+
+    if (verEl) verEl.textContent = rel.tag || AKSERA_FALLBACK.tag;
+    if (btnEl && rel.asset && rel.asset.url) btnEl.href = rel.asset.url;
+    if (metaEl && rel.asset) {
+      var sz = formatSize(rel.asset.size);
+      metaEl.textContent = sz ? rel.asset.name + " · " + sz : rel.asset.name;
+    }
+    if (shaEl && rel.sumsUrl) shaEl.href = rel.sumsUrl;
+    if (allEl && rel.htmlUrl) allEl.href = rel.htmlUrl;
+    if (cntEl) {
+      var hasCount = Number.isSafeInteger(rel.downloadCount) && rel.downloadCount > 0;
+      if (hasCount) {
+        var formatted = new Intl.NumberFormat(state.lang === "id" ? "id-ID" : "en-US").format(rel.downloadCount);
+        cntEl.textContent = t("aksera.downloadsCount").replace("{count}", formatted);
+        cntEl.hidden = false;
+      } else {
+        cntEl.textContent = "";
+        cntEl.hidden = true;
+      }
+    }
+  }
+
+  function loadAkseraRelease() {
+    try {
+      var raw = localStorage.getItem(AKSERA_CACHE_KEY);
+      if (raw) {
+        var cached = JSON.parse(raw);
+        if (cached && cached.ts <= Date.now() && Date.now() - cached.ts < CACHE_TTL_MS &&
+            cached.release && cached.release.asset && cached.release.asset.url) {
+          akseraState.release = cached.release;
+          applyAkseraReleaseUI();
+          return;
+        }
+      }
+    } catch (_) {
+      // Storage may be unavailable.
+    }
+
+    if (typeof fetch !== "function") return;
+    try {
+      fetch(AKSERA_RELEASE_API, { headers: { Accept: "application/vnd.github+json" } })
+        .then(function (res) {
+          if (!res.ok) throw new Error("Aksera API status " + res.status);
+          return res.json();
+        })
+        .then(function (json) {
+          var parsed = parseAkseraReleases(json);
+          if (!parsed) return;
+          akseraState.release = parsed;
+          applyAkseraReleaseUI();
+          try {
+            localStorage.setItem(AKSERA_CACHE_KEY, JSON.stringify({ ts: Date.now(), release: parsed }));
+          } catch (_) {
+            // Keep rendering live data if storage is unavailable.
+          }
+        })
+        .catch(function () {
+          // Keep static v0.6.3 fallback without affecting Trasea.
+        });
+    } catch (_) {
+      // Keep static v0.6.3 fallback.
+    }
   }
 
   function loadLatestRelease() {
@@ -656,6 +863,12 @@
       el.setAttribute("aria-label", t(key));
     });
 
+    var altNodes = document.querySelectorAll("[data-i18n-alt]");
+    altNodes.forEach(function (el) {
+      var key = el.getAttribute("data-i18n-alt");
+      el.setAttribute("alt", t(key));
+    });
+
     var langButtons = document.querySelectorAll(".lang-btn");
     langButtons.forEach(function (btn) {
       var active = btn.getAttribute("data-lang") === state.lang;
@@ -665,6 +878,139 @@
 
     applyReleaseUI();
     applyRepoMetaUI();
+    applyAkseraReleaseUI();
+  }
+
+  var AKSERA_RELEASE_API = "https://api.github.com/repos/Finarfin12/aksera/releases?per_page=20";
+  var AKSERA_CACHE_KEY = "aksera-release-v1";
+  var AKSERA_FALLBACK = {
+    tag: "v0.6.3",
+    htmlUrl: "https://github.com/Finarfin12/aksera/releases/latest",
+    asset: {
+      name: "Aksera_0.6.3_x64-portable.zip",
+      url: "https://github.com/Finarfin12/aksera/releases/download/v0.6.3/Aksera_0.6.3_x64-portable.zip",
+      size: 21076377
+    },
+    sumsUrl: "https://github.com/Finarfin12/aksera/releases/download/v0.6.3/SHA256SUMS.txt",
+    downloadCount: 0
+  };
+  var akseraState = {
+    release: AKSERA_FALLBACK
+  };
+
+  function parseAkseraReleases(payload) {
+    if (!Array.isArray(payload)) return null;
+    var publicReleases = payload.filter(function (rel) { return rel && !rel.draft; });
+    var stable = publicReleases.find(function (rel) { return !rel.prerelease; });
+    if (!stable || !stable.tag_name || !Array.isArray(stable.assets)) return null;
+
+    var setupAsset = null;
+    var zipAsset = null;
+    var sumsAsset = null;
+    stable.assets.forEach(function (asset) {
+      var name = String((asset && asset.name) || "");
+      var item = {
+        name: name,
+        url: asset.browser_download_url,
+        size: asset.size || 0
+      };
+      if (/-setup\.exe$/i.test(name) && !setupAsset) setupAsset = item;
+      else if (/_x64-portable\.zip$/i.test(name) && !zipAsset) zipAsset = item;
+      else if (/^SHA256SUMS\.txt$/i.test(name) && !sumsAsset) sumsAsset = item;
+    });
+
+    var primaryAsset = setupAsset || zipAsset;
+    if (!primaryAsset || !primaryAsset.url) return null;
+
+    var totalDownloads = 0;
+    publicReleases.forEach(function (rel) {
+      if (!Array.isArray(rel.assets)) return;
+      rel.assets.forEach(function (asset) {
+        if (/\.(exe|zip)$/i.test(String(asset.name || "")) && Number.isSafeInteger(asset.download_count) && asset.download_count >= 0) {
+          totalDownloads += asset.download_count;
+        }
+      });
+    });
+
+    return {
+      tag: stable.tag_name,
+      htmlUrl: stable.html_url || AKSERA_FALLBACK.htmlUrl,
+      asset: primaryAsset,
+      sumsUrl: sumsAsset && sumsAsset.url ? sumsAsset.url : AKSERA_FALLBACK.sumsUrl,
+      downloadCount: totalDownloads
+    };
+  }
+
+  function applyAkseraReleaseUI() {
+    var rel = akseraState.release || AKSERA_FALLBACK;
+    var verEl = document.getElementById("aksera-version");
+    var btnEl = document.getElementById("aksera-download-btn");
+    var metaEl = document.getElementById("aksera-asset-meta");
+    var shaEl = document.getElementById("aksera-sha-link");
+    var allEl = document.getElementById("aksera-releases-link");
+    var cntEl = document.getElementById("aksera-download-count");
+
+    if (verEl) verEl.textContent = rel.tag || AKSERA_FALLBACK.tag;
+    if (btnEl && rel.asset && rel.asset.url) btnEl.href = rel.asset.url;
+    if (metaEl && rel.asset) {
+      var sz = formatSize(rel.asset.size);
+      metaEl.textContent = sz ? rel.asset.name + " · " + sz : rel.asset.name;
+    }
+    if (shaEl && rel.sumsUrl) shaEl.href = rel.sumsUrl;
+    if (allEl && rel.htmlUrl) allEl.href = rel.htmlUrl;
+    if (cntEl) {
+      var hasCount = Number.isSafeInteger(rel.downloadCount) && rel.downloadCount > 0;
+      if (hasCount) {
+        var formatted = new Intl.NumberFormat(state.lang === "id" ? "id-ID" : "en-US").format(rel.downloadCount);
+        cntEl.textContent = t("aksera.downloadsCount").replace("{count}", formatted);
+        cntEl.hidden = false;
+      } else {
+        cntEl.textContent = "";
+        cntEl.hidden = true;
+      }
+    }
+  }
+
+  function loadAkseraRelease() {
+    try {
+      var raw = localStorage.getItem(AKSERA_CACHE_KEY);
+      if (raw) {
+        var cached = JSON.parse(raw);
+        if (cached && cached.ts <= Date.now() && Date.now() - cached.ts < CACHE_TTL_MS &&
+            cached.release && cached.release.asset && cached.release.asset.url) {
+          akseraState.release = cached.release;
+          applyAkseraReleaseUI();
+          return;
+        }
+      }
+    } catch (_) {
+      // Storage may be unavailable.
+    }
+
+    if (typeof fetch !== "function") return;
+    try {
+      fetch(AKSERA_RELEASE_API, { headers: { Accept: "application/vnd.github+json" } })
+        .then(function (res) {
+          if (!res.ok) throw new Error("Aksera API status " + res.status);
+          return res.json();
+        })
+        .then(function (json) {
+          var parsed = parseAkseraReleases(json);
+          if (!parsed) return;
+          akseraState.release = parsed;
+          applyAkseraReleaseUI();
+          try {
+            localStorage.setItem(AKSERA_CACHE_KEY, JSON.stringify({ ts: Date.now(), release: parsed }));
+          } catch (_) {
+            // Keep rendering live data if storage is unavailable.
+          }
+        })
+        .catch(function () {
+          // Keep static v0.6.3 fallback without affecting Trasea.
+        });
+    } catch (_) {
+      // Keep static v0.6.3 fallback.
+    }
   }
 
   function initTabs() {
@@ -727,6 +1073,7 @@
     initLanguageToggle();
     loadLatestRelease();
     loadRepoMeta();
+    loadAkseraRelease();
   }
 
   if (document.readyState === "loading") {

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Trasea — Clean curves. Ready to cut. | Offline Desktop Vectorizer</title>
-  <meta name="description" content="Local-first, offline desktop vectorization studio turning logos, stickers, illustrations, and sketches into print-ready SVG, PDF (RGB/CMYK/Spot), EPS, and AutoCAD R12 DXF.">
+  <meta name="description" content="Local-first, offline desktop vectorization studio turning logos, stickers, illustrations, and sketches into print-ready SVG, PDF (RGB/CMYK/Spot), EPS, and AutoCAD R12 DXF, plus Aksera, an offline font editor.">
   <meta name="theme-color" content="#14161a">
   <link rel="canonical" href="https://finarfin12.github.io/trasea/">
   <link rel="icon" type="image/svg+xml" href="branding/trasea-icon-512.svg">
@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=1.3">
+  <link rel="stylesheet" href="styles.css?v=1.4">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
@@ -38,6 +38,7 @@
       <nav class="site-nav" aria-label="Primary">
         <a href="#features" data-i18n="nav.features">Features</a>
         <a href="#formats" data-i18n="nav.formats">Formats</a>
+        <a href="#aksera" data-i18n="nav.aksera">Aksera</a>
         <a href="#download" data-i18n="nav.download">Download</a>
         <a href="#faq" data-i18n="nav.faq">FAQ</a>
       </nav>
@@ -440,7 +441,111 @@
       </div>
     </section>
 
-    <!-- 5. Download Section (All Platforms) -->
+    <!-- 5. Aksera Companion Section -->
+    <section id="aksera" class="section section-alt" aria-labelledby="aksera-title">
+      <div class="container">
+        <div class="section-head aksera-head">
+          <div class="section-eyebrow mono" data-i18n="aksera.eyebrow">COMPANION FONT STUDIO</div>
+          <div class="aksera-brand-row">
+            <img src="aksera/aksera-icon-128.png" alt="" width="48" height="48" class="aksera-icon">
+            <span class="aksera-brand-name">Aksera</span>
+            <span class="aksera-version-badge mono" id="aksera-version">v0.6.3</span>
+            <span class="aksera-license-pill mono" data-i18n="aksera.mitBadge">MIT open source</span>
+          </div>
+          <h2 id="aksera-title" class="section-title" data-i18n="aksera.title">Offline Windows font editor, built with Rust.</h2>
+          <p class="section-subtitle" data-i18n="aksera.subtitle">
+            Create, clean up, and export TTF and WOFF2 fonts directly on your Windows computer — with zero cloud uploads and zero subscriptions.
+          </p>
+        </div>
+
+        <div class="aksera-grid">
+          <article class="aksera-card">
+            <h3 data-i18n="aksera.f1Title">Draw and clean up outlines</h3>
+            <p data-i18n="aksera.f1Desc">Draw cubic Bézier curves, run live checks C1–C9, and repair outline issues in a single click.</p>
+          </article>
+          <article class="aksera-card">
+            <h3 data-i18n="aksera.f2Title">Spacing and kerning preview</h3>
+            <p data-i18n="aksera.f2Desc">Adjust sidebearings and kerning pairs side by side while checking live preview text.</p>
+          </article>
+          <article class="aksera-card">
+            <h3 data-i18n="aksera.f3Title">Import SVG and open TTF/OTF</h3>
+            <p data-i18n="aksera.f3Desc">Drop SVG artwork into any glyph or open existing TTF, OTF, TTC, and OTC fonts as UFO projects.</p>
+          </article>
+          <article class="aksera-card">
+            <h3 data-i18n="aksera.f4Title">Letter photos and handwriting sheets</h3>
+            <p data-i18n="aksera.f4Desc">Print A4 or Letter sheets, write by hand, and trace single letters or full sheets offline.</p>
+          </article>
+          <article class="aksera-card">
+            <h3 data-i18n="aksera.f5Title">Export TTF/WOFF2 and test live</h3>
+            <p data-i18n="aksera.f5Desc">Build TTF and WOFF2 fonts, verify pre-export checks, and test temporarily in Windows or a browser.</p>
+          </article>
+          <article class="aksera-card">
+            <h3 data-i18n="aksera.f6Title">Bring-your-own AI or MCP</h3>
+            <p data-i18n="aksera.f6Desc">Stays completely off until turned on. Connect your own API key, local CLI, or Claude Desktop via MCP.</p>
+          </article>
+        </div>
+
+        <div class="panel-gallery gallery-2 aksera-gallery">
+          <figure class="shot-card">
+            <div class="shot-frame">
+              <img src="aksera/check-explain.webp" alt="Aksera Check panel explaining outline rule findings in dark mode" data-i18n-alt="aksera.altCheck" width="1600" height="1006" loading="lazy">
+            </div>
+            <figcaption data-i18n="aksera.capCheck">Outline checks C1–C9 with one-click fixes and explanations</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="shot-frame">
+              <img src="aksera/import-svg.webp" alt="Aksera Import SVG dialog showing preview and metric lines" data-i18n-alt="aksera.altSvg" width="1344" height="852" loading="lazy">
+            </div>
+            <figcaption data-i18n="aksera.capSvg">Import SVG directly into the active glyph with metric fitting</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="shot-frame">
+              <img src="aksera/open-font.webp" alt="Aksera Open font dialog displaying font summary and embedding permissions" data-i18n-alt="aksera.altFont" width="1344" height="852" loading="lazy">
+            </div>
+            <figcaption data-i18n="aksera.capFont">Open TTF, OTF, TTC, and OTC fonts with embedding permission checks</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="shot-frame">
+              <img src="aksera/import-sheet.webp" alt="Aksera Import handwriting sheet dialog showing detected glyph grid" data-i18n-alt="aksera.altSheet" width="1600" height="987" loading="lazy">
+            </div>
+            <figcaption data-i18n="aksera.capSheet">Import handwriting sheets and inspect every detected letter cell</figcaption>
+          </figure>
+        </div>
+
+        <div class="aksera-download-box">
+          <div class="aksera-download-main">
+            <a id="aksera-download-btn" class="btn btn-primary btn-lg" href="https://github.com/Finarfin12/aksera/releases/download/v0.6.3/Aksera_0.6.3_x64-portable.zip">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span id="aksera-download-label" data-i18n="aksera.downloadCta">Download Aksera for Windows</span>
+            </a>
+            <div class="aksera-download-meta mono">
+              <span id="aksera-asset-meta">Aksera_0.6.3_x64-portable.zip · 20.1 MB</span>
+              <span id="aksera-download-count" class="download-count" hidden></span>
+            </div>
+          </div>
+          <div class="aksera-download-links mono">
+            <a id="aksera-sha-link" href="https://github.com/Finarfin12/aksera/releases/download/v0.6.3/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer" data-i18n="aksera.shaLink">SHA-256 checksums</a>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <a id="aksera-releases-link" href="https://github.com/Finarfin12/aksera/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="aksera.allReleases">All Aksera releases</a>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <a href="https://github.com/Finarfin12/aksera" target="_blank" rel="noopener noreferrer" data-i18n="aksera.repoLink">Aksera on GitHub</a>
+          </div>
+          <p class="aksera-note" data-i18n="aksera.smartScreen">
+            Windows 10 and 11 64-bit portable ZIP. Executables are not code-signed yet; if Windows SmartScreen appears, choose More info → Run anyway. MIT open source.
+          </p>
+        </div>
+
+        <div class="aksera-proof-strip mono" data-i18n="aksera.proofStrip">
+          100% offline · English &amp; Indonesian · 134 automated Rust tests · MIT
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Download Section (All Platforms) -->
     <section id="download" class="section">
       <div class="container">
         <div class="section-head">
@@ -564,6 +669,16 @@
             <summary data-i18n="faq.q5">How do I report a bug or request a feature?</summary>
             <p data-i18n="faq.a5">Open an issue directly on GitHub at Finarfin12/trasea/issues with your OS version, steps to reproduce, or a sample file description.</p>
           </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q6">Is Aksera part of Trasea?</summary>
+            <p data-i18n="faq.a6">No. Aksera is a separate offline font editor created by the same author.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q7">Does Aksera run on macOS?</summary>
+            <p data-i18n="faq.a7">Not yet. Aksera currently supports Windows 10 and Windows 11 64-bit.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -581,6 +696,7 @@
 
       <div class="footer-links">
         <a href="https://github.com/Finarfin12/trasea" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/Finarfin12/aksera" target="_blank" rel="noopener noreferrer" data-i18n="footer.aksera">Aksera GitHub</a>
         <a href="https://github.com/Finarfin12/trasea/releases" target="_blank" rel="noopener noreferrer" data-i18n="footer.releases">Releases</a>
         <a href="https://github.com/Finarfin12/trasea/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer" data-i18n="footer.changelog">Changelog</a>
         <a href="https://github.com/Finarfin12/trasea/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" data-i18n="footer.license">MIT License</a>
@@ -592,6 +708,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=1.3" defer></script>
+  <script src="app.js?v=1.4" defer></script>
 </body>
 </html>

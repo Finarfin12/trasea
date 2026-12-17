@@ -718,6 +718,148 @@ a:hover {
   color: var(--text-secondary);
 }
 
+/* Aksera Companion Section */
+.aksera-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+#aksera,
+#features,
+#formats,
+#download,
+#faq {
+  scroll-margin-top: 72px;
+}
+
+.aksera-brand-row {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.aksera-icon {
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.aksera-brand-name {
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--text);
+}
+
+.aksera-version-badge {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.22);
+  border: 1px solid rgba(131, 158, 255, 0.45);
+  color: #c7d6ff;
+}
+
+.aksera-license-pill {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--panel);
+  border: 1px solid var(--border-strong);
+}
+
+.aksera-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.aksera-card {
+  background: var(--panel);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+}
+
+.aksera-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.aksera-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.aksera-gallery {
+  margin-bottom: 28px;
+}
+
+.aksera-download-box {
+  background: var(--panel);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.aksera-download-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.aksera-download-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.aksera-download-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.82rem;
+}
+
+.aksera-download-links a {
+  color: var(--accent-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.aksera-note {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.aksera-proof-strip {
+  margin-top: 18px;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
 /* Download Section */
 .download-grid {
   display: grid;
@@ -914,7 +1056,8 @@ a:hover {
 @media (max-width: 1024px) {
   .spec-grid,
   .format-grid,
-  .download-grid {
+  .download-grid,
+  .aksera-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -971,9 +1114,14 @@ a:hover {
   .spec-grid,
   .format-grid,
   .download-grid,
+  .aksera-grid,
   .gallery-2,
   .gallery-3 {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .aksera-download-box .btn-lg {
+    width: 100%;
   }
 
   .section {
