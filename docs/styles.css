@@ -730,7 +730,7 @@ a:hover {
 #formats,
 #download,
 #faq {
-  scroll-margin-top: 72px;
+  scroll-margin-top: 96px;
 }
 
 .aksera-brand-row {
@@ -1154,3 +1154,7 @@ a:hover {
     animation-duration: 0.01ms !important;
   }
 }
+
+.aksera-site-link-wrap { margin-top: 10px; }
+.aksera-site-link { color: var(--accent); font-weight: 600; text-decoration: none; }
+.aksera-site-link:hover { text-decoration: underline; }
