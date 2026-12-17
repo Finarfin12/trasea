@@ -1,5 +1,10 @@
 # Changelog
 
+## Website v2.0 (2026-12-17)
+
+- Redesign `docs/` landing page with self-hosted Space Grotesk and JetBrains Mono fonts, animated raster-to-vector hero, interactive Tracing Anatomy diagram, 0-1024 px scroll ruler, WebP showcase screenshots, and footer link to the `finstools` hub.
+- Remove the separate Aksera section from the Trasea landing page so each product has its own dedicated site.
+
 ## [1.11.0] "AI Stock Metadata Helper"
 
 - Add a bilingual Stock Metadata editor with editable titles, ordered keywords, Adobe Stock categories, and individual copy actions.

@@ -3,714 +3,455 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trasea — Clean curves. Ready to cut. | Offline Desktop Vectorizer</title>
-  <meta name="description" content="Local-first, offline desktop vectorization studio turning logos, stickers, illustrations, and sketches into print-ready SVG, PDF (RGB/CMYK/Spot), EPS, and AutoCAD R12 DXF, plus Aksera, an offline font editor.">
-  <meta name="theme-color" content="#14161a">
+  <title>Trasea: Offline Desktop Vectorization Studio</title>
+  <meta name="description" content="Turn flat artwork, logos, stickers, and sketches into clean SVG, CMYK/Spot PDF, EPS, and AutoCAD DXF offline on Windows and macOS.">
   <link rel="canonical" href="https://finarfin12.github.io/trasea/">
-  <link rel="icon" type="image/svg+xml" href="branding/trasea-icon-512.svg">
+  <link rel="icon" type="image/svg+xml" href="./img/trasea-icon.svg">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://finarfin12.github.io/trasea/">
-  <meta property="og:title" content="Trasea — Clean curves. Ready to cut.">
-  <meta property="og:description" content="Free, open-source, 100% offline desktop vectorization studio for Windows and macOS. Export clean SVG, CMYK/Spot PDF, EPS, AutoCAD R12 DXF, and Brand Kit ZIP.">
-  <meta property="og:image" content="https://finarfin12.github.io/trasea/screenshots/app_node_edit.png">
-
+  <meta property="og:title" content="Trasea: Offline Desktop Vectorization Studio">
+  <meta property="og:description" content="Turn flat artwork, logos, stickers, and sketches into clean SVG, CMYK/Spot PDF, EPS, and AutoCAD DXF offline on Windows and macOS.">
+  <meta property="og:image" content="https://finarfin12.github.io/trasea/branding/trasea-logo-long.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Trasea — Clean curves. Ready to cut.">
-  <meta name="twitter:description" content="Local-first offline desktop vectorizer for graphic designers, screen printers, sticker makers, and laser/CNC shops.">
-  <meta name="twitter:image" content="https://finarfin12.github.io/trasea/screenshots/app_node_edit.png">
+  <meta name="twitter:title" content="Trasea: Offline Desktop Vectorization Studio">
+  <meta name="twitter:description" content="Turn flat artwork, logos, stickers, and sketches into clean SVG, CMYK/Spot PDF, EPS, and AutoCAD DXF offline on Windows and macOS.">
+  <meta name="twitter:image" content="https://finarfin12.github.io/trasea/branding/trasea-logo-long.png">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=1.5">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Trasea",
+    "operatingSystem": "Windows 10, Windows 11, macOS",
+    "applicationCategory": "DesignApplication",
+    "license": "https://opensource.org/license/mit",
+    "url": "https://finarfin12.github.io/trasea/",
+    "downloadUrl": "https://github.com/Finarfin12/trasea/releases/latest",
+    "softwareVersion": "1.11.0"
+  }
+  </script>
+  <link rel="stylesheet" href="./styles.css?v=2.0">
 </head>
 <body>
-  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Trasea Home">
-        <img src="branding/trasea-icon-512.svg" alt="" width="28" height="28" class="brand-icon">
-        <span class="brand-name">Trasea</span>
+  <header class="site-nav">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a class="nav-brand" href="#top" aria-label="Trasea home">
+        <img src="./img/trasea-icon.svg" alt="" width="26" height="26">
+        <span>Trasea</span>
       </a>
-
-      <nav class="site-nav" aria-label="Primary">
-        <a href="#features" data-i18n="nav.features">Features</a>
-        <a href="#formats" data-i18n="nav.formats">Formats</a>
-        <a href="#aksera" data-i18n="nav.aksera">Aksera</a>
-        <a href="#download" data-i18n="nav.download">Download</a>
-        <a href="#faq" data-i18n="nav.faq">FAQ</a>
-      </nav>
-
-      <div class="header-actions">
-        <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="a11y.langGroup">
-          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
-          <button type="button" class="lang-btn" data-lang="id" aria-pressed="false">ID</button>
-        </div>
-        <a class="btn btn-ghost btn-sm" href="https://github.com/Finarfin12/trasea" target="_blank" rel="noopener noreferrer">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/>
-          </svg>
-          <span>GitHub</span>
-          <span class="github-star-pill mono" id="github-star-pill">★ Star</span>
+      <ul class="nav-links">
+        <li><a href="#features" data-i18n="nav_features">Features</a></li>
+        <li><a href="#anatomy" data-i18n="nav_anatomy">Anatomy</a></li>
+        <li><a href="#workflow" data-i18n="nav_workflow">Workflow</a></li>
+        <li><a href="#formats" data-i18n="nav_formats">Formats</a></li>
+        <li><a href="#download" data-i18n="nav_download">Download</a></li>
+        <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="lang-btn" class="lang-btn" type="button" data-i18n="lang_btn" aria-label="Switch language to Indonesian">ID</button>
+        <a class="gh-btn" href="https://github.com/Finarfin12/trasea" target="_blank" rel="noopener" aria-label="GitHub repository">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
         </a>
-        <a class="btn btn-primary btn-sm" href="#download" data-i18n="nav.getTrasea">Download</a>
+        <a id="nav-dl-btn" class="btn btn-primary btn-sm" href="#download" data-i18n="nav_dl">Download</a>
       </div>
-    </div>
+    </nav>
   </header>
 
-  <main id="main">
-    <!-- 1. Hero Section -->
-    <section id="top" class="hero">
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <div class="version-pill">
-            <span class="cmy-dots" aria-hidden="true">
-              <span class="dot dot-c"></span>
-              <span class="dot dot-m"></span>
-              <span class="dot dot-y"></span>
-            </span>
-            <span class="mono" id="hero-version">v1.11.0</span>
-            <span class="pill-sep" aria-hidden="true">·</span>
-            <span data-i18n="hero.badge">Free &amp; Open Source · MIT</span>
-          </div>
+  <aside class="px-ruler" aria-hidden="true">
+    <span class="mono-label" style="font-size:10px">PX</span>
+    <div class="px-track">
+      <div class="px-ticks">
+        <span>1024</span><span>896</span><span>768</span><span>640</span><span>512</span><span>384</span><span>256</span><span>128</span><span>0</span>
+      </div>
+      <div id="px-marker" class="px-marker"></div>
+    </div>
+    <span id="px-section" class="px-section">HERO</span>
+  </aside>
 
-          <h1 class="hero-title" data-i18n="hero.title">Clean curves. Ready to cut.</h1>
-          <p class="hero-subtitle" data-i18n="hero.subtitle">
-            Local-first, 100% offline desktop vectorization studio. Turn flat artwork, logos, stickers, and sketches into tidy SVG, CMYK/Spot PDF, EPS, and AutoCAD R12 DXF — with zero cloud uploads and zero subscriptions.
-          </p>
-
-          <div class="hero-cta-row">
-            <a id="primary-download-btn" class="btn btn-primary btn-lg" href="https://github.com/Finarfin12/trasea/releases/latest">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                <polyline points="7 10 12 15 17 10"/>
-                <line x1="12" y1="15" x2="12" y2="3"/>
-              </svg>
-              <span id="primary-download-label" data-i18n="hero.ctaFallback">Download Trasea</span>
-            </a>
-            <a id="secondary-download-btn" class="btn btn-secondary btn-lg" href="#download" data-i18n="hero.allDownloads">All downloads</a>
+  <main id="main" class="frame">
+    <section id="top" class="band hero" data-section="HERO">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-kicker">
+            <span class="mono-label" data-i18n="hero_kicker">VECTORIZATION STUDIO</span>
+            <span id="hero-badge" class="badge-ver">v1.11.0</span>
           </div>
-
-          <div class="hero-meta mono" id="hero-download-meta">
-            <span id="hero-asset-meta">v1.11.0 · Windows &amp; macOS</span>
-            <span class="meta-sep" aria-hidden="true">·</span>
-            <a id="hero-alt-link" href="#download" data-i18n="hero.altLinkDefault">See all 4 installers</a>
+          <h1>
+            <span data-i18n="hero_title_1">Clean curves.</span>
+            <span class="outline-word" data-i18n="hero_title_outline">Ready to cut.</span>
+            <span data-i18n="hero_title_2">Offline on desktop.</span>
+          </h1>
+          <p class="hero-sub" data-i18n="hero_sub">Local-first desktop vectorization studio. Turn flat artwork, logos, stickers, and sketches into tidy SVG, CMYK/Spot PDF, EPS, and AutoCAD R12 DXF with zero cloud uploads and zero subscriptions.</p>
+          <div class="hero-ctas">
+            <a id="hero-dl-btn" class="btn btn-primary" href="#download" data-i18n="hero_btn_default">Download Trasea</a>
+            <a class="btn btn-outline" href="https://github.com/Finarfin12/trasea" target="_blank" rel="noopener" data-i18n="hero_btn_gh">View on GitHub</a>
           </div>
-
-          <div class="hero-proof-strip mono">
-            <span id="hero-proof-strip">20 public releases · 141 automated Rust tests · 9 export formats · MIT open source</span>
-            <span class="download-count" id="hero-download-count" hidden></span>
-          </div>
+          <div class="hero-meta" data-i18n="hero_meta">WINDOWS 10/11 · MACOS · NO SUBSCRIPTION · 141 RUST TESTS</div>
         </div>
 
-        <div class="studio-frame hero-frame">
-          <div class="studio-chrome" aria-hidden="true">
-            <div class="chrome-dots">
-              <span class="dot dot-c"></span>
-              <span class="dot dot-m"></span>
-              <span class="dot dot-y"></span>
-            </div>
-            <div class="chrome-title mono">trasea-studio — <span id="chrome-version">v1.11.0</span> · 100% offline</div>
-            <div class="chrome-badge mono">SVG · PDF · EPS · DXF</div>
+        <div class="hero-stage">
+          <div class="format-tiles" aria-hidden="true">
+            <div class="f-tile ft-1"><span class="ext">SVG</span><span class="sub">LAYERS</span></div>
+            <div class="f-tile ft-2"><span class="ext">PDF</span><span class="sub">CMYK / SPOT</span></div>
+            <div class="f-tile ft-3"><span class="ext">EPS</span><span class="sub">LEVEL 2</span></div>
+            <div class="f-tile ft-4"><span class="ext">DXF</span><span class="sub">AC1009 CAD</span></div>
+            <div class="f-tile ft-5"><span class="ext">PNG</span><span class="sub">MOCKUP</span></div>
+            <div class="f-tile ft-6"><span class="ext">CMYK</span><span class="sub">100%-K</span></div>
           </div>
-          <div class="studio-viewport">
-            <img
-              src="screenshots/app_node_edit.png"
-              alt="Trasea desktop studio editor showing dot-grid artboard, vector node tools, color palette, and floating zoom bar"
-              width="1440"
-              height="900"
-            >
-          </div>
+
+          <svg class="hero-trace-svg" viewBox="0 0 320 320" role="img" aria-label="Raster pixel grid traced into smooth cubic Bezier vector contours with CMY handles">
+            <g class="px-grid">
+              <rect class="px-cell" x="148" y="64" width="24" height="24"/>
+              <rect class="px-cell c-c" x="172" y="64" width="24" height="24"/>
+              <rect class="px-cell c-c" x="124" y="88" width="24" height="24"/>
+              <rect class="px-cell" x="148" y="88" width="24" height="24"/>
+              <rect class="px-cell" x="172" y="88" width="24" height="24"/>
+              <rect class="px-cell c-m" x="196" y="88" width="24" height="24"/>
+              <rect class="px-cell" x="100" y="112" width="24" height="24"/>
+              <rect class="px-cell c-c" x="124" y="112" width="24" height="24"/>
+              <rect class="px-cell" x="148" y="112" width="24" height="24"/>
+              <rect class="px-cell" x="172" y="112" width="24" height="24"/>
+              <rect class="px-cell c-y" x="196" y="112" width="24" height="24"/>
+              <rect class="px-cell" x="220" y="112" width="24" height="24"/>
+              <rect class="px-cell c-m" x="76" y="136" width="24" height="24"/>
+              <rect class="px-cell" x="100" y="136" width="24" height="24"/>
+              <rect class="px-cell" x="124" y="136" width="24" height="24"/>
+              <rect class="px-cell" x="148" y="136" width="24" height="24"/>
+              <rect class="px-cell" x="172" y="136" width="24" height="24"/>
+              <rect class="px-cell c-y" x="196" y="136" width="24" height="24"/>
+              <rect class="px-cell" x="220" y="136" width="24" height="24"/>
+              <rect class="px-cell" x="76" y="160" width="24" height="24"/>
+              <rect class="px-cell" x="100" y="160" width="24" height="24"/>
+              <rect class="px-cell" x="124" y="160" width="24" height="24"/>
+              <rect class="px-cell" x="148" y="160" width="24" height="24"/>
+              <rect class="px-cell c-c" x="172" y="160" width="24" height="24"/>
+              <rect class="px-cell" x="196" y="160" width="24" height="24"/>
+              <rect class="px-cell c-m" x="100" y="184" width="24" height="24"/>
+              <rect class="px-cell" x="124" y="184" width="24" height="24"/>
+              <rect class="px-cell c-y" x="148" y="184" width="24" height="24"/>
+              <rect class="px-cell" x="172" y="184" width="24" height="24"/>
+              <rect class="px-cell" x="100" y="208" width="24" height="24"/>
+              <rect class="px-cell c-c" x="124" y="208" width="24" height="24"/>
+            </g>
+
+            <path class="trace-fill" d="M 226 76 C 154 76 92 120 88 188 C 86 218 104 240 132 240 C 194 240 242 184 242 108 C 242 88 236 76 226 76 Z"/>
+            <path class="trace-stroke" d="M 226 76 C 154 76 92 120 88 188 C 86 218 104 240 132 240 C 194 240 242 184 242 108 C 242 88 236 76 226 76 Z"/>
+            <path class="trace-vein" d="M 74 252 C 110 218 156 170 206 116"/>
+
+            <line class="trace-handle-line" x1="226" y1="76" x2="174" y2="76"/>
+            <line class="trace-handle-line" x1="88" y1="188" x2="88" y2="146"/>
+            <line class="trace-handle-line" x1="88" y1="188" x2="88" y2="224"/>
+            <line class="trace-handle-line" x1="132" y1="240" x2="172" y2="240"/>
+            <line class="trace-handle-line" x1="242" y1="108" x2="242" y2="152"/>
+
+            <circle class="trace-handle h-c" cx="174" cy="76" r="5"/>
+            <circle class="trace-handle h-m" cx="88" cy="146" r="5"/>
+            <circle class="trace-handle h-m" cx="88" cy="224" r="5"/>
+            <circle class="trace-handle h-y" cx="172" cy="240" r="5"/>
+            <circle class="trace-handle h-c" cx="242" cy="152" r="5"/>
+
+            <rect class="trace-node" x="221" y="71" width="10" height="10"/>
+            <rect class="trace-node" x="83" y="183" width="10" height="10"/>
+            <rect class="trace-node" x="127" y="235" width="10" height="10"/>
+            <rect class="trace-node" x="237" y="103" width="10" height="10"/>
+          </svg>
         </div>
       </div>
     </section>
 
-    <!-- 2. Trust / Spec Strip -->
-    <section class="spec-strip" aria-label="Core specifications">
-      <div class="container spec-grid">
-        <div class="spec-item">
-          <div class="spec-kicker mono">01 · LOCAL-FIRST</div>
-          <h2 class="spec-title" data-i18n="trust.offlineTitle">Your artwork stays on disk</h2>
-          <p class="spec-desc" data-i18n="trust.offlineDesc">Client logos and NDA drafts never leave your machine — trace and export instantly with no server queue.</p>
+    <section id="features" class="band" data-section="01 / FEATURES" data-section-id="01 / FITUR">
+      <div class="band-head">
+        <span class="mono-label" data-i18n="s1_tag">01 / FEATURES</span>
+        <span class="mono-label" data-i18n="s1_sub">BUILT FOR PRINT &amp; CUTTING</span>
+      </div>
+      <h2 class="band-title" data-i18n="s1_title">Edit nodes, preview mockups, and audit before export.</h2>
+      <div class="cards-3">
+        <article class="f-card">
+          <span class="num">01</span>
+          <h3 data-i18n="f1_title">Real-time node editing</h3>
+          <p data-i18n="f1_desc">Drag Bezier nodes and handles on the artboard, inspect corners, and refine curves with Detail and Smooth brushes.</p>
+          <div class="shot"><img src="./img/app_node_edit.webp" alt="Trasea node editing workspace" width="1200" height="750" loading="lazy"></div>
+        </article>
+        <article class="f-card">
+          <span class="num">02</span>
+          <h3 data-i18n="f2_title">Photorealistic mockups</h3>
+          <p data-i18n="f2_desc">Preview vectors on T-shirt, sticker, tote bag, business card, and app icon presets with 1600x1200 PNG export.</p>
+          <div class="shot"><img src="./img/app_mockup_preview.webp" alt="Trasea photorealistic product mockup preview" width="1200" height="750" loading="lazy"></div>
+        </article>
+        <article class="f-card">
+          <span class="num">03</span>
+          <h3 data-i18n="f3_title">Color wheel &amp; brand kit</h3>
+          <p data-i18n="f3_desc">Lock tracing to exact HEX or .ase/.gpl brand palettes, isolate inks with Solo, and export a Brand Kit ZIP.</p>
+          <div class="shot"><img src="./img/app_color_wheel_microstock.webp" alt="Trasea studio color wheel and brand palette lock" width="1200" height="802" loading="lazy"></div>
+        </article>
+        <article class="f-card">
+          <span class="num">04</span>
+          <h3 data-i18n="f4_title">Pre-flight audit &amp; auto-fix</h3>
+          <p data-i18n="f4_desc">Scan for micro-paths, redundant nodes, and unclosed contours, then repair issues in one click before export.</p>
+          <div class="shot"><img src="./img/app_preflight_audit.webp" alt="Trasea automated pre-flight vector audit" width="1200" height="750" loading="lazy"></div>
+        </article>
+        <article class="f-card">
+          <span class="num">05</span>
+          <h3 data-i18n="f5_title">Compare offline vs AI</h3>
+          <p data-i18n="f5_desc">Compare built-in Rust/VTracer output side-by-side with your own AI API key or local CLI using live path, node, and KB metrics.</p>
+          <div class="shot"><img src="./img/app_compare_engines.webp" alt="Trasea side-by-side offline vs AI comparison" width="1200" height="750" loading="lazy"></div>
+        </article>
+        <article class="f-card">
+          <span class="num">06</span>
+          <h3 data-i18n="f6_title">Die-cut, centerline &amp; CMYK</h3>
+          <p data-i18n="f6_desc">Remove backgrounds with 0.25 pt CutContour bleed, trace single-line centerlines for laser/CNC, and soft-proof Spot PDFs.</p>
+          <div class="shot"><img src="./img/app_remove_bg_diecut.webp" alt="Trasea background removal and die-cut CutContour" width="1200" height="750" loading="lazy"></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="anatomy" class="band" data-section="02 / ANATOMY" data-section-id="02 / ANATOMI">
+      <div class="band-head">
+        <span class="mono-label" data-i18n="s2_tag">02 / ANATOMY</span>
+        <span class="mono-label" data-i18n="s2_sub">INTERACTIVE TRACING GUIDE</span>
+      </div>
+      <h2 class="band-title" data-i18n="s2_title">Every raster pixel and vector node, inspected before export.</h2>
+      <div class="anatomy-grid">
+        <div class="anatomy-canvas">
+          <svg id="anatomy-svg" class="anatomy-svg" viewBox="0 0 420 340" role="img" aria-label="Interactive tracing anatomy diagram">
+            <g class="ana-part" data-part="pixel">
+              <rect x="40" y="50" width="28" height="28" fill="rgba(154,161,174,0.22)" stroke="rgba(255,255,255,0.16)"/>
+              <rect x="68" y="50" width="28" height="28" fill="rgba(0,149,217,0.28)" stroke="rgba(255,255,255,0.16)"/>
+              <rect x="40" y="78" width="28" height="28" fill="rgba(230,0,126,0.24)" stroke="rgba(255,255,255,0.16)"/>
+              <rect x="68" y="78" width="28" height="28" fill="rgba(154,161,174,0.22)" stroke="rgba(255,255,255,0.16)"/>
+              <text x="40" y="40" fill="#9AA1AE" font-family="JetBrains Mono, monospace" font-size="10">PIXEL GRID</text>
+            </g>
+
+            <g class="ana-part" data-part="diecut">
+              <path d="M 185 38 C 122 38 78 96 78 170 C 78 242 126 292 210 292 C 294 292 346 238 346 160 C 346 90 290 38 185 38 Z" fill="none" stroke="#e6007e" stroke-width="2" stroke-dasharray="6 4"/>
+              <text x="272" y="48" fill="#e6007e" font-family="JetBrains Mono, monospace" font-size="10">CUTCONTOUR 0.25PT</text>
+            </g>
+
+            <g class="ana-part" data-part="layer">
+              <path d="M 188 64 C 138 64 102 112 102 170 C 102 224 142 266 210 266 C 276 266 318 220 318 160 C 318 106 270 64 188 64 Z" fill="rgba(109,140,255,0.20)"/>
+              <circle cx="242" cy="196" r="36" fill="rgba(242,183,5,0.24)"/>
+              <text x="268" y="290" fill="#f2b705" font-family="JetBrains Mono, monospace" font-size="10">SOLO LAYER</text>
+            </g>
+
+            <g class="ana-part" data-part="contour">
+              <path d="M 188 64 C 138 64 102 112 102 170 C 102 224 142 266 210 266 C 276 266 318 220 318 160 C 318 106 270 64 188 64 Z" fill="none" stroke="#ECEEF2" stroke-width="3"/>
+            </g>
+
+            <g class="ana-part" data-part="centerline">
+              <path d="M 134 222 C 166 190 212 148 264 108" fill="none" stroke="#0095d9" stroke-width="2.5" stroke-linecap="round"/>
+              <text x="150" y="152" fill="#0095d9" font-family="JetBrains Mono, monospace" font-size="10">CENTERLINE</text>
+            </g>
+
+            <g class="ana-part" data-part="simplify">
+              <circle cx="150" cy="76" r="4" fill="none" stroke="#9AA1AE" stroke-dasharray="2 2"/>
+              <circle cx="236" cy="76" r="4" fill="none" stroke="#9AA1AE" stroke-dasharray="2 2"/>
+              <line x1="150" y1="76" x2="236" y2="76" stroke="#9AA1AE" stroke-width="1" stroke-dasharray="3 3"/>
+            </g>
+
+            <g class="ana-part" data-part="handle">
+              <line x1="188" y1="64" x2="148" y2="64" stroke="#0095d9" stroke-width="1.5"/>
+              <line x1="188" y1="64" x2="232" y2="64" stroke="#0095d9" stroke-width="1.5"/>
+              <line x1="102" y1="170" x2="102" y2="128" stroke="#e6007e" stroke-width="1.5"/>
+              <line x1="102" y1="170" x2="102" y2="210" stroke="#e6007e" stroke-width="1.5"/>
+              <circle cx="148" cy="64" r="5" fill="#0F1013" stroke="#0095d9" stroke-width="2"/>
+              <circle cx="232" cy="64" r="5" fill="#0F1013" stroke="#0095d9" stroke-width="2"/>
+              <circle cx="102" cy="128" r="5" fill="#0F1013" stroke="#e6007e" stroke-width="2"/>
+              <circle cx="102" cy="210" r="5" fill="#0F1013" stroke="#e6007e" stroke-width="2"/>
+            </g>
+
+            <g class="ana-part" data-part="node">
+              <rect x="183" y="59" width="10" height="10" fill="#6d8cff" stroke="#fff" stroke-width="1.5"/>
+              <rect x="97" y="165" width="10" height="10" fill="#6d8cff" stroke="#fff" stroke-width="1.5"/>
+              <rect x="205" y="261" width="10" height="10" fill="#6d8cff" stroke="#fff" stroke-width="1.5"/>
+              <rect x="313" y="155" width="10" height="10" fill="#6d8cff" stroke="#fff" stroke-width="1.5"/>
+            </g>
+          </svg>
         </div>
-        <div class="spec-item">
-          <div class="spec-kicker mono">02 · MIT LICENSE</div>
-          <h2 class="spec-title" data-i18n="trust.freeTitle">Zero Subscription</h2>
-          <p class="spec-desc" data-i18n="trust.freeDesc">Completely free and open source. Every pro print tool unlocked without accounts or watermarks.</p>
-        </div>
-        <div class="spec-item">
-          <div class="spec-kicker mono">03 · PRINT &amp; PLOTTER</div>
-          <h2 class="spec-title" data-i18n="trust.formatsTitle">RGB · CMYK · Spot · DXF</h2>
-          <p class="spec-desc" data-i18n="trust.formatsDesc">Built for Illustrator, Affinity, CorelDraw, Roland/Mimaki RIPs, screen printing, and laser/CNC.</p>
-        </div>
-        <div class="spec-item">
-          <div class="spec-kicker mono">04 · OFFLINE + AI (API &amp; CLI)</div>
-          <h2 class="spec-title" data-i18n="trust.aiTitle">Compare Offline &amp; AI SVG</h2>
-          <p class="spec-desc" data-i18n="trust.aiDesc">Connect your own AI API key (Recraft, Vectorizer.AI, Claude, OpenAI, Gemini) or local AI CLI (claude, codex, gemini, opencode) and compare against Rust/VTracer with live path, node, and KB metrics.</p>
+
+        <div class="anatomy-list" role="group" aria-label="Tracing anatomy parts">
+          <button class="ana-btn" type="button" data-part="pixel" aria-pressed="false">
+            <span class="term" data-i18n="ana_pixel_t">Pixel grid</span>
+            <span class="desc" data-i18n="ana_pixel_d">Input raster cells cleaned before contour tracing begins.</span>
+          </button>
+          <button class="ana-btn" type="button" data-part="contour" aria-pressed="false">
+            <span class="term" data-i18n="ana_contour_t">Contour</span>
+            <span class="desc" data-i18n="ana_contour_d">Closed vector boundary traced around each color region.</span>
+          </button>
+          <button class="ana-btn" type="button" data-part="node" aria-pressed="false">
+            <span class="term" data-i18n="ana_node_t">Node</span>
+            <span class="desc" data-i18n="ana_node_d">Corner or smooth anchor point placed along the curve.</span>
+          </button>
+          <button class="ana-btn" type="button" data-part="handle" aria-pressed="false">
+            <span class="term" data-i18n="ana_handle_t">Bezier handle</span>
+            <span class="desc" data-i18n="ana_handle_d">Control tangent shaping curvature between two anchor nodes.</span>
+          </button>
+          <button class="ana-btn" type="button" data-part="simplify" aria-pressed="false">
+            <span class="term" data-i18n="ana_simplify_t">Simplify</span>
+            <span class="desc" data-i18n="ana_simplify_d">Reduces redundant nodes while keeping clean curve fidelity.</span>
+          </button>
+          <button class="ana-btn" type="button" data-part="centerline" aria-pressed="false">
+            <span class="term" data-i18n="ana_centerline_t">Centerline</span>
+            <span class="desc" data-i18n="ana_centerline_d">Single-line open Bezier stroke for laser and CNC engraving.</span>
+          </button>
+          <button class="ana-btn" type="button" data-part="layer" aria-pressed="false">
+            <span class="term" data-i18n="ana_layer_t">Color layer</span>
+            <span class="desc" data-i18n="ana_layer_d">Separated ink layer ready for Solo isolation or 100%-K film.</span>
+          </button>
+          <button class="ana-btn" type="button" data-part="diecut" aria-pressed="false">
+            <span class="term" data-i18n="ana_diecut_t">Die-cut</span>
+            <span class="desc" data-i18n="ana_diecut_d">0.25 pt Spot CutContour offset path surrounding the sticker bleed.</span>
+          </button>
         </div>
       </div>
     </section>
 
-    <!-- 3. Interactive Feature Tabs -->
-    <section id="features" class="section">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-eyebrow mono" data-i18n="features.eyebrow">STUDIO SHOWCASE</div>
-          <h2 class="section-title" data-i18n="features.title">Edit nodes, preview mockups, and audit before export.</h2>
-          <p class="section-subtitle" data-i18n="features.subtitle">
-            Inspect every stage from pixel cleanup and node editing to photorealistic mockups, brand kits, and pre-flight print checks.
-          </p>
-        </div>
+    <section id="workflow" class="band" data-section="03 / WORKFLOW" data-section-id="03 / ALUR">
+      <div class="band-head">
+        <span class="mono-label" data-i18n="s3_tag">03 / WORKFLOW</span>
+        <span class="mono-label" data-i18n="s3_sub">FOUR STAGES</span>
+      </div>
+      <h2 class="band-title" data-i18n="s3_title">From raster image to press-ready vector.</h2>
+      <div class="flow-grid">
+        <article class="flow-card">
+          <span class="flow-num">01</span>
+          <h3 data-i18n="w1_title">Import artwork</h3>
+          <p data-i18n="w1_desc">Open PNG, JPG, or SVG files, crop or rotate cleanly, and remove backgrounds in one click.</p>
+          <div class="shot"><img src="./img/app_svg_import.webp" alt="Import raster or SVG artwork in Trasea" width="1200" height="750" loading="lazy"></div>
+        </article>
+        <article class="flow-card">
+          <span class="flow-num">02</span>
+          <h3 data-i18n="w2_title">Trace offline or compare AI</h3>
+          <p data-i18n="w2_desc">Vectorize instantly with built-in Rust/VTracer, or compare side-by-side with your own AI key or local CLI.</p>
+          <div class="shot"><img src="./img/app_compare_engines.webp" alt="Compare offline and AI vectorization engines" width="1200" height="750" loading="lazy"></div>
+        </article>
+        <article class="flow-card">
+          <span class="flow-num">03</span>
+          <h3 data-i18n="w3_title">Refine nodes and colors</h3>
+          <p data-i18n="w3_desc">Edit Bezier handles, apply Detail and Smooth brushes, lock brand palettes, and check Studio Color Wheel.</p>
+          <div class="shot"><img src="./img/app_outline_layers.webp" alt="Outline layers and node refinement" width="1200" height="750" loading="lazy"></div>
+        </article>
+        <article class="flow-card">
+          <span class="flow-num">04</span>
+          <h3 data-i18n="w4_title">Export and audit</h3>
+          <p data-i18n="w4_desc">Run Pre-Flight Audit and export layered SVG, CMYK/Spot PDF, EPS, DXF, Brand Kit ZIP, or Adobe Stock CSV.</p>
+          <div class="shot"><img src="./img/app_preflight_audit.webp" alt="Pre-Flight Audit and export panel" width="1200" height="750" loading="lazy"></div>
+        </article>
+      </div>
+    </section>
 
-        <div class="feature-tabs" role="tablist" aria-label="Trasea features" data-i18n-aria="a11y.featureTabs">
-          <button type="button" class="tab-btn is-active" role="tab" id="tab-studio" aria-selected="true" aria-controls="panel-studio" data-tab="studio" data-i18n="tabs.studio.label">Studio Editor &amp; Nodes</button>
-          <button type="button" class="tab-btn" role="tab" id="tab-mockup" aria-selected="false" aria-controls="panel-mockup" data-tab="mockup" data-i18n="tabs.mockup.label">Photorealistic Mockups</button>
-          <button type="button" class="tab-btn" role="tab" id="tab-recolor" aria-selected="false" aria-controls="panel-recolor" data-tab="recolor" data-i18n="tabs.recolor.label">Studio Color Wheel, Brand Lock &amp; Kit</button>
-          <button type="button" class="tab-btn" role="tab" id="tab-audit" aria-selected="false" aria-controls="panel-audit" data-tab="audit" data-i18n="tabs.audit.label">Pre-Flight Audit</button>
-          <button type="button" class="tab-btn" role="tab" id="tab-compare" aria-selected="false" aria-controls="panel-compare" data-tab="compare" data-i18n="tabs.compare.label">Compare Offline vs AI</button>
-          <button type="button" class="tab-btn" role="tab" id="tab-production" aria-selected="false" aria-controls="panel-production" data-tab="production" data-i18n="tabs.production.label">Die-Cut, Centerline &amp; CMYK</button>
-          <button type="button" class="tab-btn" role="tab" id="tab-microstock" aria-selected="false" aria-controls="panel-microstock" data-tab="microstock" data-i18n="tabs.microstock.label">Microstock &amp; Stock Metadata</button>
-        </div>
+    <section id="formats" class="band" data-section="04 / FORMATS" data-section-id="04 / FORMAT">
+      <div class="band-head">
+        <span class="mono-label" data-i18n="s4_tag">04 / FORMATS</span>
+        <span class="mono-label" data-i18n="s4_sub">PRODUCTION OUTPUTS</span>
+      </div>
+      <h2 class="band-title" data-i18n="s4_title">From web-ready SVG to press-ready CMYK and CAD DXF.</h2>
+      <div class="fmt-grid">
+        <article class="p-card"><span class="num">01</span><h3 data-i18n="p1_title">Layered SVG &amp; clipboard</h3><p data-i18n="p1_desc">Named layers for Background, Colour Fields, Thin Lines, CutContour, and Registration plus 1-click Copy SVG.</p></article>
+        <article class="p-card"><span class="num">02</span><h3 data-i18n="p2_title">RGB, DeviceCMYK &amp; Spot</h3><p data-i18n="p2_desc">Pure K=100% black, registration marks, and Named Spot /Separation inks including 0.25 pt CutContour.</p></article>
+        <article class="p-card"><span class="num">03</span><h3 data-i18n="p3_title">PostScript Level 2 EPS</h3><p data-i18n="p3_desc">Native EPSF-3.0 output in RGB, CMYK, or Spot %%CMYKCustomColor for print RIPs and vinyl software.</p></article>
+        <article class="p-card"><span class="num">04</span><h3 data-i18n="p4_title">AutoCAD AC1009 DXF</h3><p data-i18n="p4_desc">Per-color layers, native CIRCLE entities, CAD Y-axis orientation, and millimeter or pixel units.</p></article>
+        <article class="p-card"><span class="num">05</span><h3 data-i18n="p5_title">Reusable swatch palettes</h3><p data-i18n="p5_desc">Export Adobe Swatch Exchange .ase Global/Spot, GIMP/Inkscape .gpl, JSON tokens, and CSS variables.</p></article>
+        <article class="p-card"><span class="num">06</span><h3 data-i18n="p6_title">Client-ready delivery bundle</h3><p data-i18n="p6_desc">Packages Original, Black, White, and Duotone SVGs alongside high-res PNG previews and swatch files.</p></article>
+        <article class="p-card"><span class="num">07</span><h3 data-i18n="p7_title">Non-destructive projects</h3><p data-i18n="p7_desc">Saves source SHA-256 link, crop/rotate/remove-bg state, brush strokes, node edits, and export presets.</p></article>
+        <article class="p-card"><span class="num">08</span><h3 data-i18n="p8_title">100%-K films &amp; stock CSV</h3><p data-i18n="p8_desc">Generate 100%-K screen separation films and Adobe Stock CSV metadata paired with 16-65 MP RGB vectors.</p></article>
+      </div>
+    </section>
 
-        <!-- Tab 1: Studio Editor & Node Tools -->
-        <div class="tab-panel is-active" role="tabpanel" id="panel-studio" aria-labelledby="tab-studio">
-          <div class="panel-header">
-            <div>
-              <h3 class="panel-title" data-i18n="tabs.studio.title">Real-Time Node Editing &amp; Brush Corrections</h3>
-              <p class="panel-desc" data-i18n="tabs.studio.desc">Drag Bézier nodes and handles on the artboard and see filled paths change as you move. Undo or redo edits immediately with Ctrl+Z and Ctrl+Y.</p>
-            </div>
-            <ul class="panel-points">
-              <li data-i18n="tabs.studio.p1">Inspect corner and smooth nodes as you edit curves</li>
-              <li data-i18n="tabs.studio.p2">Refine individual curves with the Detail and Smooth brushes</li>
-              <li data-i18n="tabs.studio.p3">Recolor the same shape repeatedly without losing the selection target</li>
-            </ul>
-          </div>
-          <div class="panel-gallery gallery-2">
-            <figure class="shot-card">
-              <div class="shot-frame">
-                <img src="screenshots/app_node_edit.png" alt="Trasea Studio Editor with dot-grid artboard and Pen Tool node controls" width="1440" height="900">
-              </div>
-              <figcaption data-i18n="tabs.studio.cap1">Studio Editor — Pen Tool, Detail/Smooth brushes, and live vector artboard</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <div class="shot-frame">
-                <img src="screenshots/app_node_inspect.png" alt="Node inspection overlay highlighting corner squares and smooth circles" width="1440" height="900">
-              </div>
-              <figcaption data-i18n="tabs.studio.cap2">Node Inspect — square corners and smooth curve handles at a glance</figcaption>
-            </figure>
-          </div>
+    <section id="download" class="band" data-section="05 / DOWNLOAD" data-section-id="05 / UNDUH">
+      <div class="band-head">
+        <span class="mono-label" data-i18n="s5_tag">05 / DOWNLOAD</span>
+        <span class="mono-label" data-i18n="s5_sub">WINDOWS &amp; MACOS</span>
+      </div>
+      <h2 class="band-title" data-i18n="s5_title">Install natively on Windows or macOS.</h2>
+      <div class="dl-grid">
+        <article class="dl-card featured">
+          <span class="dl-tag" data-i18n="dl_rec">RECOMMENDED</span>
+          <h3 data-i18n="dl_win_setup_t">Windows Installer</h3>
+          <p data-i18n="dl_win_setup_d">Standard NSIS setup for Windows 10 and 11 with Start Menu shortcut and clean uninstaller.</p>
+          <a id="dl-win-setup" class="btn btn-primary" href="https://github.com/Finarfin12/trasea/releases/download/v1.11.0/Trasea_1.11.0_x64-setup.exe" data-i18n="dl_win_setup_btn">Download .exe</a>
+          <div class="dl-meta"><span id="meta-win-setup">v1.11.0 · 14.6 MB</span></div>
+        </article>
+        <article class="dl-card">
+          <span class="dl-tag" data-i18n="dl_port">PORTABLE</span>
+          <h3 data-i18n="dl_win_port_t">Windows Portable</h3>
+          <p data-i18n="dl_win_port_d">Standalone ZIP archive. Extract anywhere and launch without administrator rights.</p>
+          <a id="dl-win-port" class="btn btn-outline" href="https://github.com/Finarfin12/trasea/releases/download/v1.11.0/Trasea_1.11.0_x64-portable.zip" data-i18n="dl_win_port_btn">Download .zip</a>
+          <div class="dl-meta"><span id="meta-win-port">v1.11.0 · 17.5 MB</span></div>
+        </article>
+        <article class="dl-card">
+          <span class="dl-tag" data-i18n="dl_mac_arm_tag">APPLE SILICON</span>
+          <h3 data-i18n="dl_mac_arm_t">macOS M1 / M2 / M3 / M4</h3>
+          <p data-i18n="dl_mac_arm_d">Native ARM64 disk image for Apple Silicon Mac computers.</p>
+          <a id="dl-mac-arm" class="btn btn-outline" href="https://github.com/Finarfin12/trasea/releases/download/v1.11.0/Trasea_1.11.0_aarch64.dmg" data-i18n="dl_mac_arm_btn">Download Apple Silicon .dmg</a>
+          <div class="dl-meta"><span id="meta-mac-arm">v1.11.0 · 7.1 MB</span></div>
+        </article>
+        <article class="dl-card">
+          <span class="dl-tag" data-i18n="dl_mac_intel_tag">INTEL X64</span>
+          <h3 data-i18n="dl_mac_intel_t">macOS Intel</h3>
+          <p data-i18n="dl_mac_intel_d">Native x86_64 disk image for Intel-based Mac computers.</p>
+          <a id="dl-mac-intel" class="btn btn-outline" href="https://github.com/Finarfin12/trasea/releases/download/v1.11.0/Trasea_1.11.0_x64.dmg" data-i18n="dl_mac_intel_btn">Download Intel .dmg</a>
+          <div class="dl-meta"><span id="meta-mac-intel">v1.11.0 · 7.5 MB</span></div>
+        </article>
+      </div>
+      <div class="dl-meta">
+        <span id="dl-release-meta">v1.11.0 · Dec 17, 2026</span>
+        <a id="dl-releases-link" href="https://github.com/Finarfin12/trasea/releases/latest" target="_blank" rel="noopener" data-i18n="dl_all">GitHub Releases &amp; SHA-256</a>
+        <a href="https://github.com/Finarfin12/trasea/blob/main/docs/RELEASE-SIGNING.md" target="_blank" rel="noopener" data-i18n="dl_signing">Verification guide</a>
+      </div>
+      <div class="dl-notes">
+        <div class="note-box">
+          <h4 data-i18n="dl_note_win_t">Windows SmartScreen</h4>
+          <p data-i18n="dl_note_win_d">Community builds are unsigned. If SmartScreen appears, choose More info then Run anyway.</p>
         </div>
-
-        <!-- Tab 2: Photorealistic Mockups -->
-        <div class="tab-panel" role="tabpanel" id="panel-mockup" aria-labelledby="tab-mockup" hidden>
-          <div class="panel-header">
-            <div>
-              <h3 class="panel-title" data-i18n="tabs.mockup.title">Instant Photorealistic Product Mockups</h3>
-              <p class="panel-desc" data-i18n="tabs.mockup.desc">
-                Preview your vector on real studio photography before sending files to clients or print shops. Drag to reposition, scale smoothly, switch light or dark surfaces, and save high-res PNGs.
-              </p>
-            </div>
-            <ul class="panel-points">
-              <li data-i18n="tabs.mockup.p1">5 built-in presets: T-Shirt, Die-Cut Sticker, Tote Bag, Business Card, App Icon</li>
-              <li data-i18n="tabs.mockup.p2">Natural fabric &amp; paper multiply blending with drag-to-reposition</li>
-              <li data-i18n="tabs.mockup.p3">1-click 1600×1200 PNG export for instant client sign-off</li>
-            </ul>
-          </div>
-          <div class="panel-gallery gallery-1">
-            <figure class="shot-card">
-              <div class="shot-frame">
-                <img src="screenshots/app_mockup_preview.png" alt="Trasea photorealistic T-Shirt mockup preview with size slider and PNG export" width="1440" height="900">
-              </div>
-              <figcaption data-i18n="tabs.mockup.cap1">Photorealistic studio mockup — natural multiply blend and 1600×1200 PNG export</figcaption>
-            </figure>
-          </div>
+        <div class="note-box">
+          <h4 data-i18n="dl_note_mac_t">macOS Gatekeeper</h4>
+          <p data-i18n="dl_note_mac_d">If macOS blocks the first launch, run xattr -cr /Applications/Trasea.app in Terminal.</p>
         </div>
-
-        <!-- Tab 3: Smart Recolor & Brand Kit ZIP -->
-        <div class="tab-panel" role="tabpanel" id="panel-recolor" aria-labelledby="tab-recolor" hidden>
-          <div class="panel-header">
-            <div>
-              <h3 class="panel-title" data-i18n="tabs.recolor.title">Studio Color Wheel, Brand Lock &amp; Kit</h3>
-              <p class="panel-desc" data-i18n="tabs.recolor.desc">Preview HSL changes on the canvas, enter a HEX value, or choose document, recent, and saved swatches.</p>
-            </div>
-            <ul class="panel-points">
-              <li data-i18n="tabs.recolor.p1">Lock tracing to exact brand colors by pasting HEX or importing .ase, .gpl, .json, or .css</li>
-              <li data-i18n="tabs.recolor.p2">Save named brand palettes and reuse them across a Batch Folder</li>
-              <li data-i18n="tabs.recolor.p3">Create color variants, isolate inks with Solo, and export a Brand Kit ZIP</li>
-            </ul>
-          </div>
-          <div class="panel-gallery gallery-2">
-            <figure class="shot-card">
-              <div class="shot-frame">
-                <img src="screenshots/app_brand_palette_lock.png" alt="Trasea editor with three locked colors and a saved brand palette" width="1550" height="1037">
-              </div>
-              <figcaption data-i18n="tabs.recolor.capLock">Brand Palette Lock with three exact colors and a named preset</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <div class="shot-frame">
-                <img src="screenshots/app_brand_kit_recolor.png" alt="Smart Recolor Duotone mode and Solo color isolation in Trasea" width="1440" height="900">
-              </div>
-              <figcaption data-i18n="tabs.recolor.cap1">Smart Recolor &amp; Solo isolation — instant brand colorways ready to package</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <!-- Tab 4: Pre-Flight Vector Audit -->
-        <div class="tab-panel" role="tabpanel" id="panel-audit" aria-labelledby="tab-audit" hidden>
-          <div class="panel-header">
-            <div>
-              <h3 class="panel-title" data-i18n="tabs.audit.title">Automated Pre-Flight Vector Audit &amp; Auto-Fix</h3>
-              <p class="panel-desc" data-i18n="tabs.audit.desc">
-                Catch plotter and press headaches before export. Trasea scans for microscopic speckle paths, redundant nodes, and open shapes, then repairs them in a single click.
-              </p>
-            </div>
-            <ul class="panel-points">
-              <li data-i18n="tabs.audit.p1">Detects tiny micro-paths, excessive nodes, and unclosed geometry</li>
-              <li data-i18n="tabs.audit.p2">1-click Auto-Fix cleans output while preserving crisp artwork detail</li>
-              <li data-i18n="tabs.audit.p3">Integrated directly inside the Export panel alongside Brand Kit ZIP</li>
-            </ul>
-          </div>
-          <div class="panel-gallery gallery-1">
-            <figure class="shot-card">
-              <div class="shot-frame">
-                <img src="screenshots/app_preflight_audit.png" alt="Pre-Flight Vector Audit panel with Auto-Fix and Export Brand Kit ZIP buttons" width="1440" height="900">
-              </div>
-              <figcaption data-i18n="tabs.audit.cap1">Pre-Flight Audit — inspect vector health and fix issues before cutting or printing</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <!-- Tab 5: Compare Offline vs AI -->
-        <div class="tab-panel" role="tabpanel" id="panel-compare" aria-labelledby="tab-compare" hidden>
-          <div class="panel-header">
-            <div>
-              <h3 class="panel-title" data-i18n="tabs.compare.title">Side-by-Side Engine Comparison (Offline vs AI)</h3>
-              <p class="panel-desc" data-i18n="tabs.compare.desc">
-                Compare Trasea's instant local Rust vector engine side-by-side against AI vectors generated via your own API key (Recraft, Vectorizer.AI, Claude, OpenAI, Gemini) or local AI CLI — with live path, node, and file-size metrics, then pick the winner in one click.
-              </p>
-            </div>
-            <ul class="panel-points">
-              <li data-i18n="tabs.compare.p1">Synchronized split comparison with live paths · nodes · KB metrics</li>
-              <li data-i18n="tabs.compare.p2">Copy SVG (Ctrl+Shift+C) and Brand Kit ZIP work on both Offline and AI sources</li>
-              <li data-i18n="tabs.compare.p3">Offline engine stays 100% private with zero external calls required</li>
-            </ul>
-          </div>
-          <div class="panel-gallery gallery-1">
-            <figure class="shot-card">
-              <div class="shot-frame">
-                <img src="screenshots/app_compare_engines.png" alt="Side-by-side comparison of Offline vector engine and AI vector output with path and node metrics" width="1440" height="900">
-              </div>
-              <figcaption data-i18n="tabs.compare.cap1">Compare Engines — inspect path count, node count, and SVG weight side by side</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <!-- Tab 6: Die-Cut, Centerline & CMYK Spot -->
-        <div class="tab-panel" role="tabpanel" id="panel-production" aria-labelledby="tab-production" hidden>
-          <div class="panel-header">
-            <div>
-              <h3 class="panel-title" data-i18n="tabs.production.title">Die-Cut Contours, Centerline Laser &amp; CMYK Spot Ink</h3>
-              <p class="panel-desc" data-i18n="tabs.production.desc">
-                Purpose-built tools for sticker shops, screen printers, and fabrication labs: 1-click background removal with CutContour bleed, single-line Centerline strokes for laser/CNC, and CMYK soft-proofing with named Spot separations.
-              </p>
-            </div>
-            <ul class="panel-points">
-              <li data-i18n="tabs.production.p1">1-click Remove Background + offset CutContour (0.25 pt Spot)</li>
-              <li data-i18n="tabs.production.p2">Centerline mode outputs pure single-line open Bézier strokes for engraving</li>
-              <li data-i18n="tabs.production.p3">CMYK Soft-Proof, Color Code Inspector, and Named Spot /Separation PDFs</li>
-            </ul>
-          </div>
-          <div class="panel-gallery gallery-3">
-            <figure class="shot-card">
-              <div class="shot-frame">
-                <img src="screenshots/app_remove_bg_diecut.png" alt="1-click Remove Background and Die-Cut CutContour line in Trasea" width="1440" height="900">
-              </div>
-              <figcaption data-i18n="tabs.production.cap1">Remove Background &amp; Die-Cut CutContour</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <div class="shot-frame">
-                <img src="screenshots/app_centerline.png" alt="Centerline single-line vector mode for laser cutters and CNC routers" width="1440" height="900">
-              </div>
-              <figcaption data-i18n="tabs.production.cap2">Centerline Single-Line (Laser / CNC)</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <div class="shot-frame">
-                <img src="screenshots/app_softproof_spot.png" alt="CMYK Soft-Proof and Named Spot Ink inspector in Trasea" width="1440" height="900">
-              </div>
-              <figcaption data-i18n="tabs.production.cap3">CMYK Soft-Proof &amp; Named Spot Ink</figcaption>
-            </figure>
-          </div>
-        </div>
-        <div class="tab-panel" role="tabpanel" id="panel-microstock" aria-labelledby="tab-microstock" hidden>
-          <div class="panel-header">
-            <div>
-              <h3 class="panel-title" data-i18n="tabs.microstock.title">Prepare Stock Vectors &amp; Metadata</h3>
-              <p class="panel-desc" data-i18n="tabs.microstock.desc">Export pure RGB SVG or EPS at 16–65 MP. Pre-Flight Audit flags undersized artboards, stray paths, and dense, jagged outlines.</p>
-            </div>
-            <ul class="panel-points">
-              <li data-i18n="tabs.microstock.p1">Edit a title, up to 49 English keywords ranked by relevance, and one of 21 Adobe Stock categories</li>
-              <li data-i18n="tabs.microstock.p2">Choose Generate with AI to use your own Claude, OpenAI, or Gemini API key, or a local CLI</li>
-              <li data-i18n="tabs.microstock.p3">Enter metadata manually, copy it for Shutterstock, or export an Adobe Stock CSV offline</li>
-            </ul>
-          </div>
-          <div class="panel-gallery gallery-2">
-            <figure class="shot-card">
-              <div class="shot-frame">
-                <img src="screenshots/app_color_wheel_microstock.png" alt="Studio Color Wheel &amp; Microstock Ready" width="1440" height="900">
-              </div>
-              <figcaption data-i18n="tabs.microstock.cap1">Studio Color Wheel &amp; Microstock Ready</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <div class="shot-frame">
-                <img src="screenshots/app_stock_metadata.png" alt="AI Stock Metadata Helper" width="1440" height="900">
-              </div>
-              <figcaption data-i18n="tabs.microstock.cap2">AI Stock Metadata Helper</figcaption>
-            </figure>
-          </div>
+        <div class="note-box">
+          <h4 data-i18n="dl_note_upd_t">In-app updater</h4>
+          <p data-i18n="dl_note_upd_d">Open Settings and check for updates. Trasea verifies SHA-256 before installing. Automatic checks are off at startup.</p>
         </div>
       </div>
     </section>
 
-    <!-- 4. Production Output Matrix -->
-    <section id="formats" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-eyebrow mono" data-i18n="formats.eyebrow">PRODUCTION OUTPUTS</div>
-          <h2 class="section-title" data-i18n="formats.title">From web-ready SVG to press-ready CMYK and CAD DXF.</h2>
-          <p class="section-subtitle" data-i18n="formats.subtitle">
-            For web &amp; brand designers, print shops, and laser workshops — pure-Rust generators with no Ghostscript or Inkscape required.
-          </p>
-        </div>
-
-        <div class="format-grid">
-          <article class="format-card">
-            <div class="format-tag mono">SVG</div>
-            <h3 data-i18n="formats.svgTitle">Layered Vector &amp; Clipboard</h3>
-            <p data-i18n="formats.svgDesc">Named layers (Background, Colour Fields, Thin Lines, CutContour, Registration) plus 1-click Copy SVG (Ctrl+Shift+C).</p>
-          </article>
-
-          <article class="format-card">
-            <div class="format-tag mono">PDF 1.4</div>
-            <h3 data-i18n="formats.pdfTitle">RGB, DeviceCMYK &amp; Spot</h3>
-            <p data-i18n="formats.pdfDesc">Pure K=100% black &amp; registration marks plus Named Spot /Separation inks including 0.25 pt CutContour.</p>
-          </article>
-
-          <article class="format-card">
-            <div class="format-tag mono">EPS</div>
-            <h3 data-i18n="formats.epsTitle">PostScript Level 2</h3>
-            <p data-i18n="formats.epsDesc">Native EPSF-3.0 output in RGB, CMYK, or Spot %%CMYKCustomColor for legacy print RIPs and vinyl software.</p>
-          </article>
-
-          <article class="format-card">
-            <div class="format-tag mono">DXF R12</div>
-            <h3 data-i18n="formats.dxfTitle">AutoCAD AC1009 CAD</h3>
-            <p data-i18n="formats.dxfDesc">Per-color layers, native CIRCLE entities, CAD Y-axis orientation, and mm (72/96/300 DPI or target width) / px units.</p>
-          </article>
-
-          <article class="format-card">
-            <div class="format-tag mono">.ASE · .GPL · .CSS</div>
-            <h3 data-i18n="formats.palTitle">Reusable Swatch Palettes</h3>
-            <p data-i18n="formats.palDesc">Export Adobe Swatch Exchange (.ase Global/Spot), GIMP/Inkscape (.gpl), JSON tokens, and CSS variables.</p>
-          </article>
-
-          <article class="format-card">
-            <div class="format-tag mono">BRAND KIT .ZIP</div>
-            <h3 data-i18n="formats.kitTitle">Client-Ready Delivery Bundle</h3>
-            <p data-i18n="formats.kitDesc">Packages Original, Black, White, and Duotone SVGs alongside high-res PNG previews and swatch files in one click.</p>
-          </article>
-
-          <article class="format-card">
-            <div class="format-tag mono">.TRASEA</div>
-            <h3 data-i18n="formats.projTitle">Non-Destructive Projects</h3>
-            <p data-i18n="formats.projDesc">Saves source SHA-256 link, crop/rotate/remove-bg state, brush strokes, node edits, spot inks, and export presets.</p>
-          </article>
-
-          <article class="format-card">
-            <div class="format-tag mono">SEPARATIONS</div>
-            <h3 data-i18n="formats.sepTitle">100%-K Screen Films</h3>
-            <p data-i18n="formats.sepDesc">Generate individual 100%-black / 100%-K separation films per ink color with registration marks ready for exposure.</p>
-          </article>
-          <article class="format-card">
-            <div class="format-tag mono">ADOBE STOCK .CSV</div>
-            <h3 data-i18n="formats.csvTitle">Stock Submission Metadata</h3>
-            <p data-i18n="formats.csvDesc">Export titles, keywords, and categories for Adobe Stock. Pair the CSV with pure RGB vectors in Microstock mode (16–65 MP SVG or EPS).</p>
-          </article>
-        </div>
+    <section id="faq" class="band" data-section="06 / FAQ" data-section-id="06 / FAQ">
+      <div class="band-head">
+        <span class="mono-label" data-i18n="s6_tag">06 / FAQ</span>
+        <span class="mono-label" data-i18n="s6_sub">COMMON QUESTIONS</span>
+      </div>
+      <h2 class="band-title" data-i18n="s6_title">Answers before you download.</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary data-i18n="q1_q">Is Trasea completely free and open source?</summary><p data-i18n="q1_a">Yes. Trasea is released under the MIT License. Every feature including CMYK/Spot PDF, AutoCAD DXF, Mockups, Brand Kit ZIP, and Pre-Flight Audit is unlocked with no account or subscription.</p></details>
+        <details class="faq-item"><summary data-i18n="q2_q">Does Trasea upload my artwork to any server?</summary><p data-i18n="q2_a">No. Preprocessing, VTracer curve fitting, node editing, and PDF/DXF generation all execute natively in Rust on your machine even offline.</p></details>
+        <details class="faq-item"><summary data-i18n="q3_q">What is the difference between offline tracing and AI engines?</summary><p data-i18n="q3_a">Offline tracing uses Trasea's built-in Rust/VTracer engine with no internet or keys. AI engines let you use your own API key or local CLI and compare results side-by-side with live metrics.</p></details>
+        <details class="faq-item"><summary data-i18n="q4_q">Which operating systems are supported?</summary><p data-i18n="q4_a">Trasea provides native 64-bit builds for Windows 10/11 (NSIS Installer and Portable ZIP) and macOS (Apple Silicon ARM64 and Intel x64 DMG).</p></details>
+        <details class="faq-item"><summary data-i18n="q5_q">How do I report a bug or request a feature?</summary><p data-i18n="q5_a">Open an issue directly on GitHub at Finarfin12/trasea/issues with your OS version, steps to reproduce, or a sample description.</p></details>
       </div>
     </section>
 
-    <!-- 5. Aksera Companion Section -->
-    <section id="aksera" class="section section-alt" aria-labelledby="aksera-title">
-      <div class="container">
-        <div class="section-head aksera-head">
-          <div class="section-eyebrow mono" data-i18n="aksera.eyebrow">COMPANION FONT STUDIO</div>
-          <div class="aksera-brand-row">
-            <img src="aksera/aksera-icon-128.png" alt="" width="48" height="48" class="aksera-icon">
-            <span class="aksera-brand-name">Aksera</span>
-            <span class="aksera-version-badge mono" id="aksera-version">v0.6.4</span>
-            <span class="aksera-license-pill mono" data-i18n="aksera.mitBadge">MIT open source</span>
-          </div>
-          <h2 id="aksera-title" class="section-title" data-i18n="aksera.title">Offline Windows font editor, built with Rust.</h2>
-          <p class="section-subtitle" data-i18n="aksera.subtitle">
-            Create, clean up, and export TTF and WOFF2 fonts directly on your Windows computer, with zero cloud uploads and zero subscriptions.
-          </p>
-          <p class="aksera-site-link-wrap">
-            <a class="aksera-site-link" href="https://finarfin12.github.io/aksera/" target="_blank" rel="noopener" data-i18n="aksera.visitSite">Visit the Aksera site &rarr;</a>
-          </p>
-        </div>
-
-        <div class="aksera-grid">
-          <article class="aksera-card">
-            <h3 data-i18n="aksera.f1Title">Draw and clean up outlines</h3>
-            <p data-i18n="aksera.f1Desc">Draw cubic Bézier curves, run live checks C1–C9, and repair outline issues in a single click.</p>
-          </article>
-          <article class="aksera-card">
-            <h3 data-i18n="aksera.f2Title">Spacing and kerning preview</h3>
-            <p data-i18n="aksera.f2Desc">Adjust sidebearings and kerning pairs side by side while checking live preview text.</p>
-          </article>
-          <article class="aksera-card">
-            <h3 data-i18n="aksera.f3Title">Import SVG and open TTF/OTF</h3>
-            <p data-i18n="aksera.f3Desc">Drop SVG artwork into any glyph or open existing TTF, OTF, TTC, and OTC fonts as UFO projects.</p>
-          </article>
-          <article class="aksera-card">
-            <h3 data-i18n="aksera.f4Title">Letter photos and handwriting sheets</h3>
-            <p data-i18n="aksera.f4Desc">Print A4 or Letter sheets, write by hand, and trace single letters or full sheets offline.</p>
-          </article>
-          <article class="aksera-card">
-            <h3 data-i18n="aksera.f5Title">Export TTF/WOFF2 and test live</h3>
-            <p data-i18n="aksera.f5Desc">Build TTF and WOFF2 fonts, verify pre-export checks, and test temporarily in Windows or a browser.</p>
-          </article>
-          <article class="aksera-card">
-            <h3 data-i18n="aksera.f6Title">Bring-your-own AI or MCP</h3>
-            <p data-i18n="aksera.f6Desc">Stays completely off until turned on. Connect your own API key, local CLI, or Claude Desktop via MCP.</p>
-          </article>
-        </div>
-
-        <div class="panel-gallery gallery-2 aksera-gallery">
-          <figure class="shot-card">
-            <div class="shot-frame">
-              <img src="aksera/check-explain.webp" alt="Aksera Check panel explaining outline rule findings in dark mode" data-i18n-alt="aksera.altCheck" width="1600" height="1006" loading="lazy">
-            </div>
-            <figcaption data-i18n="aksera.capCheck">Outline checks C1–C9 with one-click fixes and explanations</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <div class="shot-frame">
-              <img src="aksera/import-svg.webp" alt="Aksera Import SVG dialog showing preview and metric lines" data-i18n-alt="aksera.altSvg" width="1344" height="852" loading="lazy">
-            </div>
-            <figcaption data-i18n="aksera.capSvg">Import SVG directly into the active glyph with metric fitting</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <div class="shot-frame">
-              <img src="aksera/open-font.webp" alt="Aksera Open font dialog displaying font summary and embedding permissions" data-i18n-alt="aksera.altFont" width="1344" height="852" loading="lazy">
-            </div>
-            <figcaption data-i18n="aksera.capFont">Open TTF, OTF, TTC, and OTC fonts with embedding permission checks</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <div class="shot-frame">
-              <img src="aksera/import-sheet.webp" alt="Aksera Import handwriting sheet dialog showing detected glyph grid" data-i18n-alt="aksera.altSheet" width="1600" height="987" loading="lazy">
-            </div>
-            <figcaption data-i18n="aksera.capSheet">Import handwriting sheets and inspect every detected letter cell</figcaption>
-          </figure>
-        </div>
-
-        <div class="aksera-download-box">
-          <div class="aksera-download-main">
-            <a id="aksera-download-btn" class="btn btn-primary btn-lg" href="https://github.com/Finarfin12/aksera/releases/download/v0.6.4/Aksera_0.6.4_x64-portable.zip">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                <polyline points="7 10 12 15 17 10"/>
-                <line x1="12" y1="15" x2="12" y2="3"/>
-              </svg>
-              <span id="aksera-download-label" data-i18n="aksera.downloadCta">Download Aksera for Windows</span>
-            </a>
-            <div class="aksera-download-meta mono">
-              <span id="aksera-asset-meta">Aksera_0.6.4_x64-portable.zip · 20.2 MB</span>
-              <span id="aksera-download-count" class="download-count" hidden></span>
-            </div>
-          </div>
-          <div class="aksera-download-links mono">
-            <a id="aksera-sha-link" href="https://github.com/Finarfin12/aksera/releases/download/v0.6.4/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer" data-i18n="aksera.shaLink">SHA-256 checksums</a>
-            <span class="meta-sep" aria-hidden="true">·</span>
-            <a id="aksera-releases-link" href="https://github.com/Finarfin12/aksera/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="aksera.allReleases">All Aksera releases</a>
-            <span class="meta-sep" aria-hidden="true">·</span>
-            <a href="https://github.com/Finarfin12/aksera" target="_blank" rel="noopener noreferrer" data-i18n="aksera.repoLink">Aksera on GitHub</a>
-          </div>
-          <p class="aksera-note" data-i18n="aksera.smartScreen">
-            Windows 10 and 11 64-bit portable ZIP. Executables are not code-signed yet; if Windows SmartScreen appears, choose More info → Run anyway. MIT open source.
-          </p>
-        </div>
-
-        <div class="aksera-proof-strip mono" data-i18n="aksera.proofStrip">
-          100% offline · English &amp; Indonesian · 134 automated Rust tests · MIT
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Download Section (All Platforms) -->
-    <section id="download" class="section">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-eyebrow mono" data-i18n="download.eyebrow">DOWNLOAD</div>
-          <h2 class="section-title" data-i18n="download.title">Install natively on Windows or macOS.</h2>
-          <p class="section-subtitle">
-            <span data-i18n="download.subtitlePrefix">Latest release</span>
-            <span class="mono release-tag-inline" id="download-version">v1.11.0</span>
-            <span class="mono download-count" id="download-total-count" hidden></span>
-            <span data-i18n="download.subtitleSuffix">· Free, open source, zero telemetry.</span>
-          </p>
-        </div>
-
-        <div class="download-grid">
-          <article class="dl-card" data-platform="win-setup">
-            <div class="dl-card-top">
-              <span class="dl-os mono">WINDOWS · 64-BIT</span>
-              <span class="dl-rec-badge" data-i18n="download.recommended" hidden>Recommended</span>
-            </div>
-            <h3 data-i18n="download.winSetupTitle">Windows Installer</h3>
-            <p data-i18n="download.winSetupDesc">Standard NSIS setup for Windows 10 and Windows 11 with Start Menu shortcut and clean uninstaller.</p>
-            <div class="dl-file mono" id="meta-win-setup">Trasea_1.11.0_x64-setup.exe · 14.6 MB</div>
-            <a id="link-win-setup" class="btn btn-primary btn-block" href="https://github.com/Finarfin12/trasea/releases/download/v1.11.0/Trasea_1.11.0_x64-setup.exe">
-              <span data-i18n="download.btnWinSetup">Download .exe</span>
-            </a>
-          </article>
-
-          <article class="dl-card" data-platform="win-portable">
-            <div class="dl-card-top">
-              <span class="dl-os mono">WINDOWS · PORTABLE</span>
-            </div>
-            <h3 data-i18n="download.winPortableTitle">Windows Portable</h3>
-            <p data-i18n="download.winPortableDesc">Standalone ZIP archive — extract anywhere and launch without administrator privileges.</p>
-            <div class="dl-file mono" id="meta-win-portable">Trasea_1.11.0_x64-portable.zip · 17.5 MB</div>
-            <a id="link-win-portable" class="btn btn-secondary btn-block" href="https://github.com/Finarfin12/trasea/releases/download/v1.11.0/Trasea_1.11.0_x64-portable.zip">
-              <span data-i18n="download.btnWinPortable">Download .zip</span>
-            </a>
-          </article>
-
-          <article class="dl-card" data-platform="mac-arm">
-            <div class="dl-card-top">
-              <span class="dl-os mono">MACOS · APPLE SILICON</span>
-              <span class="dl-rec-badge" data-i18n="download.recommended" hidden>Recommended</span>
-            </div>
-            <h3 data-i18n="download.macArmTitle">macOS (M1 / M2 / M3 / M4)</h3>
-            <p data-i18n="download.macArmDesc">Native ARM64 disk image optimized for Apple Silicon Macs.</p>
-            <div class="dl-file mono" id="meta-mac-arm">Trasea_1.11.0_aarch64.dmg · 7.1 MB</div>
-            <a id="link-mac-arm" class="btn btn-secondary btn-block" href="https://github.com/Finarfin12/trasea/releases/download/v1.11.0/Trasea_1.11.0_aarch64.dmg">
-              <span data-i18n="download.btnMacArm">Download Apple Silicon .dmg</span>
-            </a>
-          </article>
-
-          <article class="dl-card" data-platform="mac-intel">
-            <div class="dl-card-top">
-              <span class="dl-os mono">MACOS · INTEL X64</span>
-            </div>
-            <h3 data-i18n="download.macIntelTitle">macOS (Intel)</h3>
-            <p data-i18n="download.macIntelDesc">Native x86_64 disk image for Intel-based Mac computers.</p>
-            <div class="dl-file mono" id="meta-mac-intel">Trasea_1.11.0_x64.dmg · 7.5 MB</div>
-            <a id="link-mac-intel" class="btn btn-secondary btn-block" href="https://github.com/Finarfin12/trasea/releases/download/v1.11.0/Trasea_1.11.0_x64.dmg">
-              <span data-i18n="download.btnMacIntel">Download Intel .dmg</span>
-            </a>
-          </article>
-        </div>
-
-        <div class="install-note">
-          <div class="install-note-col">
-            <h4 data-i18n="download.noteUpdaterTitle">1-Click In-App Updater</h4>
-            <p data-i18n="download.noteUpdaterDesc">Open Settings and check for updates. Trasea downloads the matching installer and verifies SHA-256 when a checksum is published. Automatic checks are off by default.</p>
-          </div>
-          <div class="install-note-col">
-            <h4 data-i18n="download.noteWinTitle">Windows SmartScreen</h4>
-            <p data-i18n="download.noteWinDesc">Community builds are unsigned. If SmartScreen appears, choose More info → Run anyway.</p>
-          </div>
-          <div class="install-note-col">
-            <h4 data-i18n="download.noteMacTitle">macOS Gatekeeper</h4>
-            <p data-i18n="download.noteMacDesc">If macOS blocks the first launch, run <code>xattr -cr /Applications/Trasea.app</code> in Terminal or allow it in Privacy &amp; Security.</p>
-          </div>
-          <div class="install-note-col">
-            <h4 data-i18n="download.noteVerifyTitle">Checksums &amp; Releases</h4>
-            <p>
-              <a id="link-all-releases" href="https://github.com/Finarfin12/trasea/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="download.noteReleasesLink">GitHub Releases &amp; SHA-256</a>
-              ·
-              <a href="https://github.com/Finarfin12/trasea/blob/main/docs/RELEASE-SIGNING.md" target="_blank" rel="noopener noreferrer" data-i18n="download.noteSigningLink">Verification guide</a>
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. FAQ Section -->
-    <section id="faq" class="section section-alt">
-      <div class="container faq-container">
-        <div class="section-head">
-          <div class="section-eyebrow mono">FAQ</div>
-          <h2 class="section-title" data-i18n="faq.title">Frequently asked questions</h2>
-        </div>
-
-        <div class="faq-list">
-          <details class="faq-item" open>
-            <summary data-i18n="faq.q1">Is Trasea completely free and open source?</summary>
-            <p data-i18n="faq.a1">Yes. Trasea is released under the MIT License. Every feature — including CMYK/Spot PDF, AutoCAD DXF, Photorealistic Mockups, Brand Kit ZIP, and Pre-Flight Audit — is unlocked with no account, watermark, or subscription.</p>
-          </details>
-
-          <details class="faq-item">
-            <summary data-i18n="faq.q2">Does Trasea upload my artwork to any server?</summary>
-            <p data-i18n="faq.a2">No. Preprocessing, VTracer curve fitting, node editing, and PDF/DXF generation all execute natively in Rust on your CPU/GPU—even with Wi-Fi switched off.</p>
-          </details>
-
-          <details class="faq-item">
-            <summary data-i18n="faq.q3">What is the difference between Offline Tracing and AI Engines (API &amp; CLI)?</summary>
-            <p data-i18n="faq.a3">Offline Tracing uses Trasea's built-in Rust/VTracer engine for instant, fully local vectorization with no internet or keys. AI Engines let you bring your own API key (Recraft, Vectorizer.AI, Claude, OpenAI, or Gemini) or a local AI CLI (claude, codex, gemini, opencode) and compare both results side-by-side with live path, node, and KB metrics.</p>
-          </details>
-
-          <details class="faq-item">
-            <summary data-i18n="faq.q4">Which operating systems are supported?</summary>
-            <p data-i18n="faq.a4">Trasea provides native 64-bit builds for Windows 10/11 (NSIS Installer and Portable ZIP) as well as macOS (both Apple Silicon ARM64 and Intel x64 DMG packages).</p>
-          </details>
-
-          <details class="faq-item">
-            <summary data-i18n="faq.q5">How do I report a bug or request a feature?</summary>
-            <p data-i18n="faq.a5">Open an issue directly on GitHub at Finarfin12/trasea/issues with your OS version, steps to reproduce, or a sample file description.</p>
-          </details>
-
-          <details class="faq-item">
-            <summary data-i18n="faq.q6">Is Aksera part of Trasea?</summary>
-            <p data-i18n="faq.a6">No. Aksera is a separate offline font editor created by the same author.</p>
-          </details>
-
-          <details class="faq-item">
-            <summary data-i18n="faq.q7">Does Aksera run on macOS?</summary>
-            <p data-i18n="faq.a7">Not yet. Aksera currently supports Windows 10 and Windows 11 64-bit.</p>
-          </details>
-        </div>
-      </div>
+    <section class="band closing-cta" data-section="START" data-section-id="MULAI">
+      <h2 data-i18n="cta_title">Trace your first image.</h2>
+      <p data-i18n="cta_sub">Download Trasea for Windows or macOS and vectorize offline.</p>
+      <a id="cta-dl-btn" class="btn btn-primary" href="#download" data-i18n="cta_btn">Download Trasea</a>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <div class="brand">
-          <img src="branding/trasea-icon-512.svg" alt="" width="24" height="24" class="brand-icon">
-          <span class="brand-name">Trasea</span>
-        </div>
-        <p class="footer-tagline" data-i18n="footer.tagline">Clean curves. Ready to cut. Local-first open-source vectorization studio.</p>
-      </div>
-
-      <div class="footer-links">
-        <a href="https://github.com/Finarfin12/trasea" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://github.com/Finarfin12/aksera" target="_blank" rel="noopener noreferrer" data-i18n="footer.aksera">Aksera GitHub</a>
-        <a href="https://github.com/Finarfin12/trasea/releases" target="_blank" rel="noopener noreferrer" data-i18n="footer.releases">Releases</a>
-        <a href="https://github.com/Finarfin12/trasea/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer" data-i18n="footer.changelog">Changelog</a>
-        <a href="https://github.com/Finarfin12/trasea/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" data-i18n="footer.license">MIT License</a>
-        <a href="https://github.com/Finarfin12/trasea/issues" target="_blank" rel="noopener noreferrer" data-i18n="footer.issues">Report Issue</a>
-      </div>
+    <div class="footer-links">
+      <a href="https://finarfin12.github.io/" data-i18n="ft_hub">finstools</a>
+      <a href="https://github.com/Finarfin12/trasea" target="_blank" rel="noopener" data-i18n="ft_github">GitHub</a>
+      <a href="https://github.com/Finarfin12/trasea/blob/main/CHANGELOG.md" target="_blank" rel="noopener" data-i18n="ft_changelog">Changelog</a>
+      <a href="https://github.com/Finarfin12/trasea/blob/main/LICENSE" target="_blank" rel="noopener" data-i18n="ft_license">MIT License</a>
+      <a href="https://github.com/Finarfin12/trasea/blob/main/docs/RELEASE-SIGNING.md" target="_blank" rel="noopener" data-i18n="ft_signing">Release signing</a>
+      <a href="https://github.com/Finarfin12/trasea/issues" target="_blank" rel="noopener" data-i18n="ft_issues">Issues</a>
     </div>
-    <div class="container footer-bottom mono">
-      <span data-i18n="footer.meta">MIT License · Rust + Tauri · Zero telemetry</span>
-    </div>
+    <span data-i18n="ft_copy">© 2026 Finarfin12</span>
   </footer>
 
-  <script src="app.js?v=1.5" defer></script>
+  <script src="./i18n.js?v=2.0"></script>
+  <script src="./app.js?v=2.0"></script>
 </body>
 </html>
